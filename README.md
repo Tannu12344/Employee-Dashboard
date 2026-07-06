@@ -4,11 +4,11 @@ A modern Employee Dashboard built with React, TypeScript, and Tailwind CSS. The 
 
 ## Live Demo
 
-**Demo:** (Add your Vercel URL)
+**Demo:** https://employee-dashboard-one-nu.vercel.app/
 
-## GitHub Repository
+## GitHub Repository https://github.com/Tannu12344/Employee-Dashboard/
 
-**Repository:** (Add your GitHub repository URL)
+**Repository:** 
 
 ---
 
@@ -202,9 +202,9 @@ Frontend Developer
 
 GitHub: https://github.com/Tannu12344
 
-LinkedIn: (Add your LinkedIn URL)
+LinkedIn: https://www.linkedin.com/in/tannu-singh-14b13620b/
 
-Email: (Add your email)
+Email: tannusingh8597@gmail.com
 
 ---
 
