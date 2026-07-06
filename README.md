@@ -1,77 +1,213 @@
-# Employee Dashboard — Phase 1
+# Employee Dashboard
 
-Project scaffold, tooling, theming, routing, and the app shell (sidebar +
-navbar). No data fetching, forms, or charts yet — those are later phases.
+A modern Employee Dashboard built with React, TypeScript, and Tailwind CSS. The application provides employee management, attendance tracking, leave management, company announcements, and an AI-powered announcement summarizer through a clean, responsive interface.
 
-## Stack
+## Live Demo
 
-React 19 · TypeScript · Vite · Tailwind CSS · React Router · Zustand ·
-TanStack Query · React Hook Form · Zod · Framer Motion · Recharts ·
-Lucide React · date-fns
+**Demo:** (Add your Vercel URL)
 
-## Getting started
+## GitHub Repository
+
+**Repository:** (Add your GitHub repository URL)
+
+---
+
+# Features
+
+## Dashboard
+- Employee overview
+- Attendance statistics
+- Leave summary
+- Quick insights
+- Responsive dashboard cards
+
+## Attendance
+- Attendance dashboard
+- Attendance summary
+- Calendar view
+- Attendance history
+
+## Leave Management
+- Leave summary
+- Leave request form
+- Leave type selection
+- Date validation
+
+## Team Directory
+- Employee cards
+- Search employees
+- Department filter
+- Sorting
+- Employee details modal
+- Employee profile page
+
+## Company Announcements
+- Announcement cards
+- Search announcements
+- Category filter
+- Pinned announcements
+- Read More modal
+
+## AI Announcement Summarizer
+- AI-generated announcement summary
+- Key action items
+- Important dates
+- Estimated reading time
+- Graceful fallback when API key is unavailable
+
+## User Experience
+- Responsive design
+- Dark mode
+- Loading skeletons
+- Empty states
+- Accessible components
+
+---
+
+# Tech Stack
+
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- React Router
+- TanStack Query
+- Zustand
+- Lucide React
+- OpenAI-compatible API
+- Mock JSON APIs
+
+---
+
+# Folder Structure
+
+```
+src
+├── components
+├── data
+├── hooks
+├── layouts
+├── pages
+├── providers
+├── router
+├── services
+├── store
+├── types
+└── utils
+```
+
+---
+
+# Installation
+
+Clone the repository
+
+```bash
+git clone <repository-url>
+```
+
+Install dependencies
 
 ```bash
 npm install
+```
+
+Start development server
+
+```bash
 npm run dev
 ```
 
-| Script                | Purpose                              |
-| ---------------------- | ------------------------------------- |
-| `npm run dev`          | Start the Vite dev server             |
-| `npm run build`        | Type-check and build for production   |
-| `npm run preview`      | Preview the production build locally  |
-| `npm run lint`         | Run ESLint                            |
-| `npm run lint:fix`     | Run ESLint with autofix               |
-| `npm run format`       | Format with Prettier                  |
-| `npm run format:check` | Check formatting without writing      |
+Build for production
 
-## Folder structure
-
-```
-src/
-├── components/
-│   └── layout/        # Sidebar, Navbar, ThemeToggle — shell-only components
-├── config/
-│   └── navigation.ts  # Single source of truth for sidebar nav items
-├── layouts/
-│   ├── AppLayout.tsx  # Authenticated shell: sidebar + navbar + <Outlet />
-│   └── AuthLayout.tsx # Centered layout for /login
-├── lib/
-│   └── utils.ts        # cn() class-merging helper
-├── pages/               # Route-level components (one per route)
-├── providers/
-│   ├── ThemeProvider.tsx    # Resolves 'system' theme, syncs <html class="dark">
-│   ├── QueryProvider.tsx    # TanStack Query client
-│   └── AppProviders.tsx     # Composition root
-├── router/
-│   ├── routes.tsx      # Route table (createBrowserRouter)
-│   └── index.tsx        # <RouterProvider />
-├── store/
-│   ├── useThemeStore.ts # Persisted theme preference
-│   └── useUIStore.ts     # Sidebar collapse / mobile drawer state
-└── types/
-    └── index.ts          # Shared shell + domain types
+```bash
+npm run build
 ```
 
-## Path aliases
+Preview production build
 
-`@/*` resolves to `src/*`, configured in both `tsconfig.app.json` and
-`vite.config.ts` so editor intellisense and the bundler agree.
+```bash
+npm run preview
+```
 
-## Theming
+---
 
-Design tokens are CSS variables in `src/index.css` (light on `:root`, dark
-overrides on `.dark`), consumed through `tailwind.config.ts`. A small inline
-script in `index.html` applies the persisted theme class before React
-hydrates, avoiding a flash of the wrong theme. `ThemeProvider` owns
-resolving `'system'` against the OS media query and keeps it in sync live.
+# Environment Variables
 
-## What's intentionally not here yet
+Create a `.env` file in the project root.
 
-- Data fetching / API layer (TanStack Query is wired up, unused so far)
-- Forms (React Hook Form + Zod dependencies installed, no forms yet)
-- Charts (Recharts installed, Dashboard widgets are placeholders)
-- Auth guarding on routes (Login page + AuthLayout exist, no guard logic)
+```env
+VITE_OPENAI_API_KEY=your_api_key
+```
 
-These land in later phases per the brief.
+If no API key is provided, the application automatically falls back to an intelligent mock summarizer.
+
+---
+
+# AI Tools Used
+
+This project was developed with assistance from AI coding tools.
+
+- Claude
+- ChatGPT
+
+AI assistance was used for:
+- Component scaffolding
+- Code generation
+- Architecture guidance
+- Refactoring
+- Documentation
+- UI improvements
+
+All generated code was reviewed, integrated, tested, and adapted manually.
+
+---
+
+# Assumptions
+
+- Backend APIs are mocked using local JSON files.
+- Employee data is stored in-memory for demonstration purposes.
+- Attendance and leave statistics are sample values.
+- AI summarization uses a mock fallback when an API key is unavailable.
+
+---
+
+# Trade-offs
+
+- No authentication backend.
+- No persistent database.
+- Mock APIs instead of real REST endpoints.
+- Employee profile statistics are demonstration values.
+
+---
+
+# Future Improvements
+
+- Authentication
+- Role-based access control
+- Real backend integration
+- Real-time notifications
+- Calendar integration
+- Export reports
+- Unit and integration tests
+- Internationalization (i18n)
+
+---
+
+# Author
+
+**Tannu Singh**
+
+Frontend Developer
+
+GitHub: https://github.com/Tannu12344
+
+LinkedIn: (Add your LinkedIn URL)
+
+Email: (Add your email)
+
+---
+
+# License
+
+This project was developed as a Frontend Assignment.
