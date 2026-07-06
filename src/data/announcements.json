@@ -1,0 +1,74 @@
+[
+  {
+    "id": "ann-01",
+    "title": "Q3 All-Hands scheduled for July 15",
+    "body": "Join us for the Q3 all-hands meeting covering roadmap updates, hiring plans, and a Q&A with leadership. Calendar invite to follow.",
+    "category": "event",
+    "author": "People Operations",
+    "publishedAt": "2026-07-01T09:00:00",
+    "pinned": true
+  },
+  {
+    "id": "ann-02",
+    "title": "Updated remote work policy now in effect",
+    "body": "Starting this month, hybrid teams move to a 3-day in-office minimum. Full details are on the internal policy portal.",
+    "category": "policy",
+    "author": "Human Resources",
+    "publishedAt": "2026-06-28T14:30:00",
+    "pinned": true
+  },
+  {
+    "id": "ann-03",
+    "title": "Payroll system maintenance this weekend",
+    "body": "Payroll self-service will be unavailable Saturday 10pm–2am while we migrate to the new provider. No impact to pay dates.",
+    "category": "urgent",
+    "author": "Finance",
+    "publishedAt": "2026-06-30T11:00:00",
+    "pinned": false
+  },
+  {
+    "id": "ann-04",
+    "title": "Congratulations to our Q2 Star Performers",
+    "body": "Please join us in congratulating this quarter's Star Performer award recipients, recognized for outstanding impact across Engineering and Sales.",
+    "category": "celebration",
+    "author": "Leadership Team",
+    "publishedAt": "2026-06-25T10:00:00",
+    "pinned": false
+  },
+  {
+    "id": "ann-05",
+    "title": "New health insurance provider starting August 1",
+    "body": "We are switching to a new health insurance provider with expanded coverage. Enrollment sessions will be held next week.",
+    "category": "policy",
+    "author": "People Operations",
+    "publishedAt": "2026-06-20T09:00:00",
+    "pinned": false
+  },
+  {
+    "id": "ann-06",
+    "title": "Office closed for Independence Day",
+    "body": "All offices will be closed on July 3rd in observance of Independence Day. Normal operations resume July 6th.",
+    "category": "general",
+    "author": "Facilities",
+    "publishedAt": "2026-06-29T08:00:00",
+    "pinned": false
+  },
+  {
+    "id": "ann-07",
+    "title": "New learning stipend program launched",
+    "body": "Every employee now has an annual $1,000 learning stipend for courses, books, and conferences. Details on the L&D portal.",
+    "category": "general",
+    "author": "People Operations",
+    "publishedAt": "2026-06-15T09:00:00",
+    "pinned": false
+  },
+  {
+    "id": "ann-08",
+    "title": "Security training due by end of month",
+    "body": "All employees must complete the annual security awareness training by July 31st. Contact IT if you have not received the link.",
+    "category": "urgent",
+    "author": "IT Security",
+    "publishedAt": "2026-06-18T13:00:00",
+    "pinned": false
+  }
+]

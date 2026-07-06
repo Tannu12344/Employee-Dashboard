@@ -1,0 +1,7832 @@
+[
+  {
+    "id": "att-00001",
+    "employeeId": "emp-001",
+    "date": "2026-06-05",
+    "status": "present",
+    "checkIn": "2026-06-05T08:55:00",
+    "checkOut": "2026-06-05T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00002",
+    "employeeId": "emp-001",
+    "date": "2026-06-06",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00003",
+    "employeeId": "emp-001",
+    "date": "2026-06-07",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00004",
+    "employeeId": "emp-001",
+    "date": "2026-06-08",
+    "status": "present",
+    "checkIn": "2026-06-08T08:55:00",
+    "checkOut": "2026-06-08T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00005",
+    "employeeId": "emp-001",
+    "date": "2026-06-09",
+    "status": "half-day",
+    "checkIn": "2026-06-09T09:00:00",
+    "checkOut": "2026-06-09T13:00:00",
+    "hoursWorked": 4
+  },
+  {
+    "id": "att-00006",
+    "employeeId": "emp-001",
+    "date": "2026-06-10",
+    "status": "present",
+    "checkIn": "2026-06-10T08:55:00",
+    "checkOut": "2026-06-10T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00007",
+    "employeeId": "emp-001",
+    "date": "2026-06-11",
+    "status": "present",
+    "checkIn": "2026-06-11T08:55:00",
+    "checkOut": "2026-06-11T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00008",
+    "employeeId": "emp-001",
+    "date": "2026-06-12",
+    "status": "late",
+    "checkIn": "2026-06-12T09:36:00",
+    "checkOut": "2026-06-12T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00009",
+    "employeeId": "emp-001",
+    "date": "2026-06-13",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00010",
+    "employeeId": "emp-001",
+    "date": "2026-06-14",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00011",
+    "employeeId": "emp-001",
+    "date": "2026-06-15",
+    "status": "late",
+    "checkIn": "2026-06-15T09:33:00",
+    "checkOut": "2026-06-15T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00012",
+    "employeeId": "emp-001",
+    "date": "2026-06-16",
+    "status": "holiday",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00013",
+    "employeeId": "emp-001",
+    "date": "2026-06-17",
+    "status": "present",
+    "checkIn": "2026-06-17T08:55:00",
+    "checkOut": "2026-06-17T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00014",
+    "employeeId": "emp-001",
+    "date": "2026-06-18",
+    "status": "absent",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00015",
+    "employeeId": "emp-001",
+    "date": "2026-06-19",
+    "status": "present",
+    "checkIn": "2026-06-19T08:55:00",
+    "checkOut": "2026-06-19T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00016",
+    "employeeId": "emp-001",
+    "date": "2026-06-20",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00017",
+    "employeeId": "emp-001",
+    "date": "2026-06-21",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00018",
+    "employeeId": "emp-001",
+    "date": "2026-06-22",
+    "status": "present",
+    "checkIn": "2026-06-22T08:55:00",
+    "checkOut": "2026-06-22T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00019",
+    "employeeId": "emp-001",
+    "date": "2026-06-23",
+    "status": "present",
+    "checkIn": "2026-06-23T08:55:00",
+    "checkOut": "2026-06-23T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00020",
+    "employeeId": "emp-001",
+    "date": "2026-06-24",
+    "status": "present",
+    "checkIn": "2026-06-24T08:55:00",
+    "checkOut": "2026-06-24T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00021",
+    "employeeId": "emp-001",
+    "date": "2026-06-25",
+    "status": "present",
+    "checkIn": "2026-06-25T08:55:00",
+    "checkOut": "2026-06-25T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00022",
+    "employeeId": "emp-001",
+    "date": "2026-06-26",
+    "status": "present",
+    "checkIn": "2026-06-26T08:55:00",
+    "checkOut": "2026-06-26T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00023",
+    "employeeId": "emp-001",
+    "date": "2026-06-27",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00024",
+    "employeeId": "emp-001",
+    "date": "2026-06-28",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00025",
+    "employeeId": "emp-001",
+    "date": "2026-06-29",
+    "status": "half-day",
+    "checkIn": "2026-06-29T09:00:00",
+    "checkOut": "2026-06-29T13:00:00",
+    "hoursWorked": 4
+  },
+  {
+    "id": "att-00026",
+    "employeeId": "emp-001",
+    "date": "2026-06-30",
+    "status": "present",
+    "checkIn": "2026-06-30T08:55:00",
+    "checkOut": "2026-06-30T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00027",
+    "employeeId": "emp-001",
+    "date": "2026-07-01",
+    "status": "present",
+    "checkIn": "2026-07-01T08:55:00",
+    "checkOut": "2026-07-01T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00028",
+    "employeeId": "emp-001",
+    "date": "2026-07-02",
+    "status": "late",
+    "checkIn": "2026-07-02T09:36:00",
+    "checkOut": "2026-07-02T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00029",
+    "employeeId": "emp-001",
+    "date": "2026-07-03",
+    "status": "present",
+    "checkIn": "2026-07-03T08:55:00",
+    "checkOut": "2026-07-03T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00030",
+    "employeeId": "emp-001",
+    "date": "2026-07-04",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00031",
+    "employeeId": "emp-002",
+    "date": "2026-06-05",
+    "status": "present",
+    "checkIn": "2026-06-05T08:55:00",
+    "checkOut": "2026-06-05T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00032",
+    "employeeId": "emp-002",
+    "date": "2026-06-06",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00033",
+    "employeeId": "emp-002",
+    "date": "2026-06-07",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00034",
+    "employeeId": "emp-002",
+    "date": "2026-06-08",
+    "status": "present",
+    "checkIn": "2026-06-08T08:55:00",
+    "checkOut": "2026-06-08T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00035",
+    "employeeId": "emp-002",
+    "date": "2026-06-09",
+    "status": "half-day",
+    "checkIn": "2026-06-09T09:00:00",
+    "checkOut": "2026-06-09T13:00:00",
+    "hoursWorked": 4
+  },
+  {
+    "id": "att-00036",
+    "employeeId": "emp-002",
+    "date": "2026-06-10",
+    "status": "present",
+    "checkIn": "2026-06-10T08:55:00",
+    "checkOut": "2026-06-10T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00037",
+    "employeeId": "emp-002",
+    "date": "2026-06-11",
+    "status": "present",
+    "checkIn": "2026-06-11T08:55:00",
+    "checkOut": "2026-06-11T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00038",
+    "employeeId": "emp-002",
+    "date": "2026-06-12",
+    "status": "late",
+    "checkIn": "2026-06-12T09:36:00",
+    "checkOut": "2026-06-12T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00039",
+    "employeeId": "emp-002",
+    "date": "2026-06-13",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00040",
+    "employeeId": "emp-002",
+    "date": "2026-06-14",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00041",
+    "employeeId": "emp-002",
+    "date": "2026-06-15",
+    "status": "late",
+    "checkIn": "2026-06-15T09:33:00",
+    "checkOut": "2026-06-15T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00042",
+    "employeeId": "emp-002",
+    "date": "2026-06-16",
+    "status": "holiday",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00043",
+    "employeeId": "emp-002",
+    "date": "2026-06-17",
+    "status": "present",
+    "checkIn": "2026-06-17T08:55:00",
+    "checkOut": "2026-06-17T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00044",
+    "employeeId": "emp-002",
+    "date": "2026-06-18",
+    "status": "absent",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00045",
+    "employeeId": "emp-002",
+    "date": "2026-06-19",
+    "status": "present",
+    "checkIn": "2026-06-19T08:55:00",
+    "checkOut": "2026-06-19T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00046",
+    "employeeId": "emp-002",
+    "date": "2026-06-20",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00047",
+    "employeeId": "emp-002",
+    "date": "2026-06-21",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00048",
+    "employeeId": "emp-002",
+    "date": "2026-06-22",
+    "status": "present",
+    "checkIn": "2026-06-22T08:55:00",
+    "checkOut": "2026-06-22T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00049",
+    "employeeId": "emp-002",
+    "date": "2026-06-23",
+    "status": "present",
+    "checkIn": "2026-06-23T08:55:00",
+    "checkOut": "2026-06-23T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00050",
+    "employeeId": "emp-002",
+    "date": "2026-06-24",
+    "status": "present",
+    "checkIn": "2026-06-24T08:55:00",
+    "checkOut": "2026-06-24T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00051",
+    "employeeId": "emp-002",
+    "date": "2026-06-25",
+    "status": "present",
+    "checkIn": "2026-06-25T08:55:00",
+    "checkOut": "2026-06-25T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00052",
+    "employeeId": "emp-002",
+    "date": "2026-06-26",
+    "status": "present",
+    "checkIn": "2026-06-26T08:55:00",
+    "checkOut": "2026-06-26T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00053",
+    "employeeId": "emp-002",
+    "date": "2026-06-27",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00054",
+    "employeeId": "emp-002",
+    "date": "2026-06-28",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00055",
+    "employeeId": "emp-002",
+    "date": "2026-06-29",
+    "status": "half-day",
+    "checkIn": "2026-06-29T09:00:00",
+    "checkOut": "2026-06-29T13:00:00",
+    "hoursWorked": 4
+  },
+  {
+    "id": "att-00056",
+    "employeeId": "emp-002",
+    "date": "2026-06-30",
+    "status": "present",
+    "checkIn": "2026-06-30T08:55:00",
+    "checkOut": "2026-06-30T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00057",
+    "employeeId": "emp-002",
+    "date": "2026-07-01",
+    "status": "present",
+    "checkIn": "2026-07-01T08:55:00",
+    "checkOut": "2026-07-01T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00058",
+    "employeeId": "emp-002",
+    "date": "2026-07-02",
+    "status": "late",
+    "checkIn": "2026-07-02T09:36:00",
+    "checkOut": "2026-07-02T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00059",
+    "employeeId": "emp-002",
+    "date": "2026-07-03",
+    "status": "present",
+    "checkIn": "2026-07-03T08:55:00",
+    "checkOut": "2026-07-03T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00060",
+    "employeeId": "emp-002",
+    "date": "2026-07-04",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00061",
+    "employeeId": "emp-003",
+    "date": "2026-06-05",
+    "status": "present",
+    "checkIn": "2026-06-05T08:55:00",
+    "checkOut": "2026-06-05T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00062",
+    "employeeId": "emp-003",
+    "date": "2026-06-06",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00063",
+    "employeeId": "emp-003",
+    "date": "2026-06-07",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00064",
+    "employeeId": "emp-003",
+    "date": "2026-06-08",
+    "status": "present",
+    "checkIn": "2026-06-08T08:55:00",
+    "checkOut": "2026-06-08T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00065",
+    "employeeId": "emp-003",
+    "date": "2026-06-09",
+    "status": "half-day",
+    "checkIn": "2026-06-09T09:00:00",
+    "checkOut": "2026-06-09T13:00:00",
+    "hoursWorked": 4
+  },
+  {
+    "id": "att-00066",
+    "employeeId": "emp-003",
+    "date": "2026-06-10",
+    "status": "present",
+    "checkIn": "2026-06-10T08:55:00",
+    "checkOut": "2026-06-10T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00067",
+    "employeeId": "emp-003",
+    "date": "2026-06-11",
+    "status": "present",
+    "checkIn": "2026-06-11T08:55:00",
+    "checkOut": "2026-06-11T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00068",
+    "employeeId": "emp-003",
+    "date": "2026-06-12",
+    "status": "late",
+    "checkIn": "2026-06-12T09:36:00",
+    "checkOut": "2026-06-12T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00069",
+    "employeeId": "emp-003",
+    "date": "2026-06-13",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00070",
+    "employeeId": "emp-003",
+    "date": "2026-06-14",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00071",
+    "employeeId": "emp-003",
+    "date": "2026-06-15",
+    "status": "late",
+    "checkIn": "2026-06-15T09:33:00",
+    "checkOut": "2026-06-15T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00072",
+    "employeeId": "emp-003",
+    "date": "2026-06-16",
+    "status": "holiday",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00073",
+    "employeeId": "emp-003",
+    "date": "2026-06-17",
+    "status": "present",
+    "checkIn": "2026-06-17T08:55:00",
+    "checkOut": "2026-06-17T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00074",
+    "employeeId": "emp-003",
+    "date": "2026-06-18",
+    "status": "absent",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00075",
+    "employeeId": "emp-003",
+    "date": "2026-06-19",
+    "status": "present",
+    "checkIn": "2026-06-19T08:55:00",
+    "checkOut": "2026-06-19T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00076",
+    "employeeId": "emp-003",
+    "date": "2026-06-20",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00077",
+    "employeeId": "emp-003",
+    "date": "2026-06-21",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00078",
+    "employeeId": "emp-003",
+    "date": "2026-06-22",
+    "status": "present",
+    "checkIn": "2026-06-22T08:55:00",
+    "checkOut": "2026-06-22T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00079",
+    "employeeId": "emp-003",
+    "date": "2026-06-23",
+    "status": "present",
+    "checkIn": "2026-06-23T08:55:00",
+    "checkOut": "2026-06-23T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00080",
+    "employeeId": "emp-003",
+    "date": "2026-06-24",
+    "status": "present",
+    "checkIn": "2026-06-24T08:55:00",
+    "checkOut": "2026-06-24T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00081",
+    "employeeId": "emp-003",
+    "date": "2026-06-25",
+    "status": "present",
+    "checkIn": "2026-06-25T08:55:00",
+    "checkOut": "2026-06-25T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00082",
+    "employeeId": "emp-003",
+    "date": "2026-06-26",
+    "status": "present",
+    "checkIn": "2026-06-26T08:55:00",
+    "checkOut": "2026-06-26T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00083",
+    "employeeId": "emp-003",
+    "date": "2026-06-27",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00084",
+    "employeeId": "emp-003",
+    "date": "2026-06-28",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00085",
+    "employeeId": "emp-003",
+    "date": "2026-06-29",
+    "status": "half-day",
+    "checkIn": "2026-06-29T09:00:00",
+    "checkOut": "2026-06-29T13:00:00",
+    "hoursWorked": 4
+  },
+  {
+    "id": "att-00086",
+    "employeeId": "emp-003",
+    "date": "2026-06-30",
+    "status": "present",
+    "checkIn": "2026-06-30T08:55:00",
+    "checkOut": "2026-06-30T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00087",
+    "employeeId": "emp-003",
+    "date": "2026-07-01",
+    "status": "present",
+    "checkIn": "2026-07-01T08:55:00",
+    "checkOut": "2026-07-01T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00088",
+    "employeeId": "emp-003",
+    "date": "2026-07-02",
+    "status": "late",
+    "checkIn": "2026-07-02T09:36:00",
+    "checkOut": "2026-07-02T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00089",
+    "employeeId": "emp-003",
+    "date": "2026-07-03",
+    "status": "present",
+    "checkIn": "2026-07-03T08:55:00",
+    "checkOut": "2026-07-03T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00090",
+    "employeeId": "emp-003",
+    "date": "2026-07-04",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00091",
+    "employeeId": "emp-004",
+    "date": "2026-06-05",
+    "status": "present",
+    "checkIn": "2026-06-05T08:55:00",
+    "checkOut": "2026-06-05T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00092",
+    "employeeId": "emp-004",
+    "date": "2026-06-06",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00093",
+    "employeeId": "emp-004",
+    "date": "2026-06-07",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00094",
+    "employeeId": "emp-004",
+    "date": "2026-06-08",
+    "status": "present",
+    "checkIn": "2026-06-08T08:55:00",
+    "checkOut": "2026-06-08T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00095",
+    "employeeId": "emp-004",
+    "date": "2026-06-09",
+    "status": "half-day",
+    "checkIn": "2026-06-09T09:00:00",
+    "checkOut": "2026-06-09T13:00:00",
+    "hoursWorked": 4
+  },
+  {
+    "id": "att-00096",
+    "employeeId": "emp-004",
+    "date": "2026-06-10",
+    "status": "present",
+    "checkIn": "2026-06-10T08:55:00",
+    "checkOut": "2026-06-10T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00097",
+    "employeeId": "emp-004",
+    "date": "2026-06-11",
+    "status": "present",
+    "checkIn": "2026-06-11T08:55:00",
+    "checkOut": "2026-06-11T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00098",
+    "employeeId": "emp-004",
+    "date": "2026-06-12",
+    "status": "late",
+    "checkIn": "2026-06-12T09:36:00",
+    "checkOut": "2026-06-12T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00099",
+    "employeeId": "emp-004",
+    "date": "2026-06-13",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00100",
+    "employeeId": "emp-004",
+    "date": "2026-06-14",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00101",
+    "employeeId": "emp-004",
+    "date": "2026-06-15",
+    "status": "late",
+    "checkIn": "2026-06-15T09:33:00",
+    "checkOut": "2026-06-15T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00102",
+    "employeeId": "emp-004",
+    "date": "2026-06-16",
+    "status": "holiday",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00103",
+    "employeeId": "emp-004",
+    "date": "2026-06-17",
+    "status": "present",
+    "checkIn": "2026-06-17T08:55:00",
+    "checkOut": "2026-06-17T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00104",
+    "employeeId": "emp-004",
+    "date": "2026-06-18",
+    "status": "absent",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00105",
+    "employeeId": "emp-004",
+    "date": "2026-06-19",
+    "status": "present",
+    "checkIn": "2026-06-19T08:55:00",
+    "checkOut": "2026-06-19T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00106",
+    "employeeId": "emp-004",
+    "date": "2026-06-20",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00107",
+    "employeeId": "emp-004",
+    "date": "2026-06-21",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00108",
+    "employeeId": "emp-004",
+    "date": "2026-06-22",
+    "status": "present",
+    "checkIn": "2026-06-22T08:55:00",
+    "checkOut": "2026-06-22T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00109",
+    "employeeId": "emp-004",
+    "date": "2026-06-23",
+    "status": "present",
+    "checkIn": "2026-06-23T08:55:00",
+    "checkOut": "2026-06-23T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00110",
+    "employeeId": "emp-004",
+    "date": "2026-06-24",
+    "status": "present",
+    "checkIn": "2026-06-24T08:55:00",
+    "checkOut": "2026-06-24T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00111",
+    "employeeId": "emp-004",
+    "date": "2026-06-25",
+    "status": "present",
+    "checkIn": "2026-06-25T08:55:00",
+    "checkOut": "2026-06-25T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00112",
+    "employeeId": "emp-004",
+    "date": "2026-06-26",
+    "status": "present",
+    "checkIn": "2026-06-26T08:55:00",
+    "checkOut": "2026-06-26T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00113",
+    "employeeId": "emp-004",
+    "date": "2026-06-27",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00114",
+    "employeeId": "emp-004",
+    "date": "2026-06-28",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00115",
+    "employeeId": "emp-004",
+    "date": "2026-06-29",
+    "status": "half-day",
+    "checkIn": "2026-06-29T09:00:00",
+    "checkOut": "2026-06-29T13:00:00",
+    "hoursWorked": 4
+  },
+  {
+    "id": "att-00116",
+    "employeeId": "emp-004",
+    "date": "2026-06-30",
+    "status": "present",
+    "checkIn": "2026-06-30T08:55:00",
+    "checkOut": "2026-06-30T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00117",
+    "employeeId": "emp-004",
+    "date": "2026-07-01",
+    "status": "present",
+    "checkIn": "2026-07-01T08:55:00",
+    "checkOut": "2026-07-01T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00118",
+    "employeeId": "emp-004",
+    "date": "2026-07-02",
+    "status": "late",
+    "checkIn": "2026-07-02T09:36:00",
+    "checkOut": "2026-07-02T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00119",
+    "employeeId": "emp-004",
+    "date": "2026-07-03",
+    "status": "present",
+    "checkIn": "2026-07-03T08:55:00",
+    "checkOut": "2026-07-03T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00120",
+    "employeeId": "emp-004",
+    "date": "2026-07-04",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00121",
+    "employeeId": "emp-005",
+    "date": "2026-06-05",
+    "status": "present",
+    "checkIn": "2026-06-05T08:55:00",
+    "checkOut": "2026-06-05T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00122",
+    "employeeId": "emp-005",
+    "date": "2026-06-06",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00123",
+    "employeeId": "emp-005",
+    "date": "2026-06-07",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00124",
+    "employeeId": "emp-005",
+    "date": "2026-06-08",
+    "status": "present",
+    "checkIn": "2026-06-08T08:55:00",
+    "checkOut": "2026-06-08T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00125",
+    "employeeId": "emp-005",
+    "date": "2026-06-09",
+    "status": "half-day",
+    "checkIn": "2026-06-09T09:00:00",
+    "checkOut": "2026-06-09T13:00:00",
+    "hoursWorked": 4
+  },
+  {
+    "id": "att-00126",
+    "employeeId": "emp-005",
+    "date": "2026-06-10",
+    "status": "present",
+    "checkIn": "2026-06-10T08:55:00",
+    "checkOut": "2026-06-10T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00127",
+    "employeeId": "emp-005",
+    "date": "2026-06-11",
+    "status": "present",
+    "checkIn": "2026-06-11T08:55:00",
+    "checkOut": "2026-06-11T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00128",
+    "employeeId": "emp-005",
+    "date": "2026-06-12",
+    "status": "late",
+    "checkIn": "2026-06-12T09:36:00",
+    "checkOut": "2026-06-12T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00129",
+    "employeeId": "emp-005",
+    "date": "2026-06-13",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00130",
+    "employeeId": "emp-005",
+    "date": "2026-06-14",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00131",
+    "employeeId": "emp-005",
+    "date": "2026-06-15",
+    "status": "late",
+    "checkIn": "2026-06-15T09:33:00",
+    "checkOut": "2026-06-15T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00132",
+    "employeeId": "emp-005",
+    "date": "2026-06-16",
+    "status": "holiday",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00133",
+    "employeeId": "emp-005",
+    "date": "2026-06-17",
+    "status": "present",
+    "checkIn": "2026-06-17T08:55:00",
+    "checkOut": "2026-06-17T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00134",
+    "employeeId": "emp-005",
+    "date": "2026-06-18",
+    "status": "absent",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00135",
+    "employeeId": "emp-005",
+    "date": "2026-06-19",
+    "status": "present",
+    "checkIn": "2026-06-19T08:55:00",
+    "checkOut": "2026-06-19T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00136",
+    "employeeId": "emp-005",
+    "date": "2026-06-20",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00137",
+    "employeeId": "emp-005",
+    "date": "2026-06-21",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00138",
+    "employeeId": "emp-005",
+    "date": "2026-06-22",
+    "status": "present",
+    "checkIn": "2026-06-22T08:55:00",
+    "checkOut": "2026-06-22T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00139",
+    "employeeId": "emp-005",
+    "date": "2026-06-23",
+    "status": "present",
+    "checkIn": "2026-06-23T08:55:00",
+    "checkOut": "2026-06-23T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00140",
+    "employeeId": "emp-005",
+    "date": "2026-06-24",
+    "status": "present",
+    "checkIn": "2026-06-24T08:55:00",
+    "checkOut": "2026-06-24T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00141",
+    "employeeId": "emp-005",
+    "date": "2026-06-25",
+    "status": "present",
+    "checkIn": "2026-06-25T08:55:00",
+    "checkOut": "2026-06-25T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00142",
+    "employeeId": "emp-005",
+    "date": "2026-06-26",
+    "status": "present",
+    "checkIn": "2026-06-26T08:55:00",
+    "checkOut": "2026-06-26T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00143",
+    "employeeId": "emp-005",
+    "date": "2026-06-27",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00144",
+    "employeeId": "emp-005",
+    "date": "2026-06-28",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00145",
+    "employeeId": "emp-005",
+    "date": "2026-06-29",
+    "status": "half-day",
+    "checkIn": "2026-06-29T09:00:00",
+    "checkOut": "2026-06-29T13:00:00",
+    "hoursWorked": 4
+  },
+  {
+    "id": "att-00146",
+    "employeeId": "emp-005",
+    "date": "2026-06-30",
+    "status": "present",
+    "checkIn": "2026-06-30T08:55:00",
+    "checkOut": "2026-06-30T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00147",
+    "employeeId": "emp-005",
+    "date": "2026-07-01",
+    "status": "present",
+    "checkIn": "2026-07-01T08:55:00",
+    "checkOut": "2026-07-01T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00148",
+    "employeeId": "emp-005",
+    "date": "2026-07-02",
+    "status": "late",
+    "checkIn": "2026-07-02T09:36:00",
+    "checkOut": "2026-07-02T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00149",
+    "employeeId": "emp-005",
+    "date": "2026-07-03",
+    "status": "present",
+    "checkIn": "2026-07-03T08:55:00",
+    "checkOut": "2026-07-03T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00150",
+    "employeeId": "emp-005",
+    "date": "2026-07-04",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00151",
+    "employeeId": "emp-006",
+    "date": "2026-06-05",
+    "status": "present",
+    "checkIn": "2026-06-05T08:55:00",
+    "checkOut": "2026-06-05T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00152",
+    "employeeId": "emp-006",
+    "date": "2026-06-06",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00153",
+    "employeeId": "emp-006",
+    "date": "2026-06-07",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00154",
+    "employeeId": "emp-006",
+    "date": "2026-06-08",
+    "status": "present",
+    "checkIn": "2026-06-08T08:55:00",
+    "checkOut": "2026-06-08T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00155",
+    "employeeId": "emp-006",
+    "date": "2026-06-09",
+    "status": "half-day",
+    "checkIn": "2026-06-09T09:00:00",
+    "checkOut": "2026-06-09T13:00:00",
+    "hoursWorked": 4
+  },
+  {
+    "id": "att-00156",
+    "employeeId": "emp-006",
+    "date": "2026-06-10",
+    "status": "present",
+    "checkIn": "2026-06-10T08:55:00",
+    "checkOut": "2026-06-10T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00157",
+    "employeeId": "emp-006",
+    "date": "2026-06-11",
+    "status": "present",
+    "checkIn": "2026-06-11T08:55:00",
+    "checkOut": "2026-06-11T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00158",
+    "employeeId": "emp-006",
+    "date": "2026-06-12",
+    "status": "late",
+    "checkIn": "2026-06-12T09:36:00",
+    "checkOut": "2026-06-12T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00159",
+    "employeeId": "emp-006",
+    "date": "2026-06-13",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00160",
+    "employeeId": "emp-006",
+    "date": "2026-06-14",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00161",
+    "employeeId": "emp-006",
+    "date": "2026-06-15",
+    "status": "late",
+    "checkIn": "2026-06-15T09:33:00",
+    "checkOut": "2026-06-15T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00162",
+    "employeeId": "emp-006",
+    "date": "2026-06-16",
+    "status": "holiday",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00163",
+    "employeeId": "emp-006",
+    "date": "2026-06-17",
+    "status": "present",
+    "checkIn": "2026-06-17T08:55:00",
+    "checkOut": "2026-06-17T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00164",
+    "employeeId": "emp-006",
+    "date": "2026-06-18",
+    "status": "absent",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00165",
+    "employeeId": "emp-006",
+    "date": "2026-06-19",
+    "status": "present",
+    "checkIn": "2026-06-19T08:55:00",
+    "checkOut": "2026-06-19T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00166",
+    "employeeId": "emp-006",
+    "date": "2026-06-20",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00167",
+    "employeeId": "emp-006",
+    "date": "2026-06-21",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00168",
+    "employeeId": "emp-006",
+    "date": "2026-06-22",
+    "status": "present",
+    "checkIn": "2026-06-22T08:55:00",
+    "checkOut": "2026-06-22T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00169",
+    "employeeId": "emp-006",
+    "date": "2026-06-23",
+    "status": "present",
+    "checkIn": "2026-06-23T08:55:00",
+    "checkOut": "2026-06-23T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00170",
+    "employeeId": "emp-006",
+    "date": "2026-06-24",
+    "status": "present",
+    "checkIn": "2026-06-24T08:55:00",
+    "checkOut": "2026-06-24T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00171",
+    "employeeId": "emp-006",
+    "date": "2026-06-25",
+    "status": "present",
+    "checkIn": "2026-06-25T08:55:00",
+    "checkOut": "2026-06-25T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00172",
+    "employeeId": "emp-006",
+    "date": "2026-06-26",
+    "status": "present",
+    "checkIn": "2026-06-26T08:55:00",
+    "checkOut": "2026-06-26T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00173",
+    "employeeId": "emp-006",
+    "date": "2026-06-27",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00174",
+    "employeeId": "emp-006",
+    "date": "2026-06-28",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00175",
+    "employeeId": "emp-006",
+    "date": "2026-06-29",
+    "status": "half-day",
+    "checkIn": "2026-06-29T09:00:00",
+    "checkOut": "2026-06-29T13:00:00",
+    "hoursWorked": 4
+  },
+  {
+    "id": "att-00176",
+    "employeeId": "emp-006",
+    "date": "2026-06-30",
+    "status": "present",
+    "checkIn": "2026-06-30T08:55:00",
+    "checkOut": "2026-06-30T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00177",
+    "employeeId": "emp-006",
+    "date": "2026-07-01",
+    "status": "present",
+    "checkIn": "2026-07-01T08:55:00",
+    "checkOut": "2026-07-01T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00178",
+    "employeeId": "emp-006",
+    "date": "2026-07-02",
+    "status": "late",
+    "checkIn": "2026-07-02T09:36:00",
+    "checkOut": "2026-07-02T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00179",
+    "employeeId": "emp-006",
+    "date": "2026-07-03",
+    "status": "present",
+    "checkIn": "2026-07-03T08:55:00",
+    "checkOut": "2026-07-03T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00180",
+    "employeeId": "emp-006",
+    "date": "2026-07-04",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00181",
+    "employeeId": "emp-007",
+    "date": "2026-06-05",
+    "status": "present",
+    "checkIn": "2026-06-05T08:55:00",
+    "checkOut": "2026-06-05T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00182",
+    "employeeId": "emp-007",
+    "date": "2026-06-06",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00183",
+    "employeeId": "emp-007",
+    "date": "2026-06-07",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00184",
+    "employeeId": "emp-007",
+    "date": "2026-06-08",
+    "status": "present",
+    "checkIn": "2026-06-08T08:55:00",
+    "checkOut": "2026-06-08T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00185",
+    "employeeId": "emp-007",
+    "date": "2026-06-09",
+    "status": "half-day",
+    "checkIn": "2026-06-09T09:00:00",
+    "checkOut": "2026-06-09T13:00:00",
+    "hoursWorked": 4
+  },
+  {
+    "id": "att-00186",
+    "employeeId": "emp-007",
+    "date": "2026-06-10",
+    "status": "present",
+    "checkIn": "2026-06-10T08:55:00",
+    "checkOut": "2026-06-10T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00187",
+    "employeeId": "emp-007",
+    "date": "2026-06-11",
+    "status": "present",
+    "checkIn": "2026-06-11T08:55:00",
+    "checkOut": "2026-06-11T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00188",
+    "employeeId": "emp-007",
+    "date": "2026-06-12",
+    "status": "late",
+    "checkIn": "2026-06-12T09:36:00",
+    "checkOut": "2026-06-12T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00189",
+    "employeeId": "emp-007",
+    "date": "2026-06-13",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00190",
+    "employeeId": "emp-007",
+    "date": "2026-06-14",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00191",
+    "employeeId": "emp-007",
+    "date": "2026-06-15",
+    "status": "late",
+    "checkIn": "2026-06-15T09:33:00",
+    "checkOut": "2026-06-15T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00192",
+    "employeeId": "emp-007",
+    "date": "2026-06-16",
+    "status": "holiday",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00193",
+    "employeeId": "emp-007",
+    "date": "2026-06-17",
+    "status": "present",
+    "checkIn": "2026-06-17T08:55:00",
+    "checkOut": "2026-06-17T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00194",
+    "employeeId": "emp-007",
+    "date": "2026-06-18",
+    "status": "absent",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00195",
+    "employeeId": "emp-007",
+    "date": "2026-06-19",
+    "status": "present",
+    "checkIn": "2026-06-19T08:55:00",
+    "checkOut": "2026-06-19T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00196",
+    "employeeId": "emp-007",
+    "date": "2026-06-20",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00197",
+    "employeeId": "emp-007",
+    "date": "2026-06-21",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00198",
+    "employeeId": "emp-007",
+    "date": "2026-06-22",
+    "status": "present",
+    "checkIn": "2026-06-22T08:55:00",
+    "checkOut": "2026-06-22T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00199",
+    "employeeId": "emp-007",
+    "date": "2026-06-23",
+    "status": "present",
+    "checkIn": "2026-06-23T08:55:00",
+    "checkOut": "2026-06-23T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00200",
+    "employeeId": "emp-007",
+    "date": "2026-06-24",
+    "status": "present",
+    "checkIn": "2026-06-24T08:55:00",
+    "checkOut": "2026-06-24T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00201",
+    "employeeId": "emp-007",
+    "date": "2026-06-25",
+    "status": "present",
+    "checkIn": "2026-06-25T08:55:00",
+    "checkOut": "2026-06-25T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00202",
+    "employeeId": "emp-007",
+    "date": "2026-06-26",
+    "status": "present",
+    "checkIn": "2026-06-26T08:55:00",
+    "checkOut": "2026-06-26T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00203",
+    "employeeId": "emp-007",
+    "date": "2026-06-27",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00204",
+    "employeeId": "emp-007",
+    "date": "2026-06-28",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00205",
+    "employeeId": "emp-007",
+    "date": "2026-06-29",
+    "status": "half-day",
+    "checkIn": "2026-06-29T09:00:00",
+    "checkOut": "2026-06-29T13:00:00",
+    "hoursWorked": 4
+  },
+  {
+    "id": "att-00206",
+    "employeeId": "emp-007",
+    "date": "2026-06-30",
+    "status": "present",
+    "checkIn": "2026-06-30T08:55:00",
+    "checkOut": "2026-06-30T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00207",
+    "employeeId": "emp-007",
+    "date": "2026-07-01",
+    "status": "present",
+    "checkIn": "2026-07-01T08:55:00",
+    "checkOut": "2026-07-01T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00208",
+    "employeeId": "emp-007",
+    "date": "2026-07-02",
+    "status": "late",
+    "checkIn": "2026-07-02T09:36:00",
+    "checkOut": "2026-07-02T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00209",
+    "employeeId": "emp-007",
+    "date": "2026-07-03",
+    "status": "present",
+    "checkIn": "2026-07-03T08:55:00",
+    "checkOut": "2026-07-03T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00210",
+    "employeeId": "emp-007",
+    "date": "2026-07-04",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00211",
+    "employeeId": "emp-008",
+    "date": "2026-06-05",
+    "status": "present",
+    "checkIn": "2026-06-05T08:55:00",
+    "checkOut": "2026-06-05T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00212",
+    "employeeId": "emp-008",
+    "date": "2026-06-06",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00213",
+    "employeeId": "emp-008",
+    "date": "2026-06-07",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00214",
+    "employeeId": "emp-008",
+    "date": "2026-06-08",
+    "status": "present",
+    "checkIn": "2026-06-08T08:55:00",
+    "checkOut": "2026-06-08T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00215",
+    "employeeId": "emp-008",
+    "date": "2026-06-09",
+    "status": "half-day",
+    "checkIn": "2026-06-09T09:00:00",
+    "checkOut": "2026-06-09T13:00:00",
+    "hoursWorked": 4
+  },
+  {
+    "id": "att-00216",
+    "employeeId": "emp-008",
+    "date": "2026-06-10",
+    "status": "present",
+    "checkIn": "2026-06-10T08:55:00",
+    "checkOut": "2026-06-10T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00217",
+    "employeeId": "emp-008",
+    "date": "2026-06-11",
+    "status": "present",
+    "checkIn": "2026-06-11T08:55:00",
+    "checkOut": "2026-06-11T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00218",
+    "employeeId": "emp-008",
+    "date": "2026-06-12",
+    "status": "late",
+    "checkIn": "2026-06-12T09:36:00",
+    "checkOut": "2026-06-12T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00219",
+    "employeeId": "emp-008",
+    "date": "2026-06-13",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00220",
+    "employeeId": "emp-008",
+    "date": "2026-06-14",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00221",
+    "employeeId": "emp-008",
+    "date": "2026-06-15",
+    "status": "late",
+    "checkIn": "2026-06-15T09:33:00",
+    "checkOut": "2026-06-15T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00222",
+    "employeeId": "emp-008",
+    "date": "2026-06-16",
+    "status": "holiday",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00223",
+    "employeeId": "emp-008",
+    "date": "2026-06-17",
+    "status": "present",
+    "checkIn": "2026-06-17T08:55:00",
+    "checkOut": "2026-06-17T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00224",
+    "employeeId": "emp-008",
+    "date": "2026-06-18",
+    "status": "absent",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00225",
+    "employeeId": "emp-008",
+    "date": "2026-06-19",
+    "status": "present",
+    "checkIn": "2026-06-19T08:55:00",
+    "checkOut": "2026-06-19T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00226",
+    "employeeId": "emp-008",
+    "date": "2026-06-20",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00227",
+    "employeeId": "emp-008",
+    "date": "2026-06-21",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00228",
+    "employeeId": "emp-008",
+    "date": "2026-06-22",
+    "status": "present",
+    "checkIn": "2026-06-22T08:55:00",
+    "checkOut": "2026-06-22T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00229",
+    "employeeId": "emp-008",
+    "date": "2026-06-23",
+    "status": "present",
+    "checkIn": "2026-06-23T08:55:00",
+    "checkOut": "2026-06-23T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00230",
+    "employeeId": "emp-008",
+    "date": "2026-06-24",
+    "status": "present",
+    "checkIn": "2026-06-24T08:55:00",
+    "checkOut": "2026-06-24T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00231",
+    "employeeId": "emp-008",
+    "date": "2026-06-25",
+    "status": "present",
+    "checkIn": "2026-06-25T08:55:00",
+    "checkOut": "2026-06-25T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00232",
+    "employeeId": "emp-008",
+    "date": "2026-06-26",
+    "status": "present",
+    "checkIn": "2026-06-26T08:55:00",
+    "checkOut": "2026-06-26T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00233",
+    "employeeId": "emp-008",
+    "date": "2026-06-27",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00234",
+    "employeeId": "emp-008",
+    "date": "2026-06-28",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00235",
+    "employeeId": "emp-008",
+    "date": "2026-06-29",
+    "status": "half-day",
+    "checkIn": "2026-06-29T09:00:00",
+    "checkOut": "2026-06-29T13:00:00",
+    "hoursWorked": 4
+  },
+  {
+    "id": "att-00236",
+    "employeeId": "emp-008",
+    "date": "2026-06-30",
+    "status": "present",
+    "checkIn": "2026-06-30T08:55:00",
+    "checkOut": "2026-06-30T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00237",
+    "employeeId": "emp-008",
+    "date": "2026-07-01",
+    "status": "present",
+    "checkIn": "2026-07-01T08:55:00",
+    "checkOut": "2026-07-01T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00238",
+    "employeeId": "emp-008",
+    "date": "2026-07-02",
+    "status": "late",
+    "checkIn": "2026-07-02T09:36:00",
+    "checkOut": "2026-07-02T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00239",
+    "employeeId": "emp-008",
+    "date": "2026-07-03",
+    "status": "present",
+    "checkIn": "2026-07-03T08:55:00",
+    "checkOut": "2026-07-03T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00240",
+    "employeeId": "emp-008",
+    "date": "2026-07-04",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00241",
+    "employeeId": "emp-009",
+    "date": "2026-06-05",
+    "status": "present",
+    "checkIn": "2026-06-05T08:55:00",
+    "checkOut": "2026-06-05T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00242",
+    "employeeId": "emp-009",
+    "date": "2026-06-06",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00243",
+    "employeeId": "emp-009",
+    "date": "2026-06-07",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00244",
+    "employeeId": "emp-009",
+    "date": "2026-06-08",
+    "status": "present",
+    "checkIn": "2026-06-08T08:55:00",
+    "checkOut": "2026-06-08T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00245",
+    "employeeId": "emp-009",
+    "date": "2026-06-09",
+    "status": "half-day",
+    "checkIn": "2026-06-09T09:00:00",
+    "checkOut": "2026-06-09T13:00:00",
+    "hoursWorked": 4
+  },
+  {
+    "id": "att-00246",
+    "employeeId": "emp-009",
+    "date": "2026-06-10",
+    "status": "present",
+    "checkIn": "2026-06-10T08:55:00",
+    "checkOut": "2026-06-10T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00247",
+    "employeeId": "emp-009",
+    "date": "2026-06-11",
+    "status": "present",
+    "checkIn": "2026-06-11T08:55:00",
+    "checkOut": "2026-06-11T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00248",
+    "employeeId": "emp-009",
+    "date": "2026-06-12",
+    "status": "late",
+    "checkIn": "2026-06-12T09:36:00",
+    "checkOut": "2026-06-12T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00249",
+    "employeeId": "emp-009",
+    "date": "2026-06-13",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00250",
+    "employeeId": "emp-009",
+    "date": "2026-06-14",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00251",
+    "employeeId": "emp-009",
+    "date": "2026-06-15",
+    "status": "late",
+    "checkIn": "2026-06-15T09:33:00",
+    "checkOut": "2026-06-15T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00252",
+    "employeeId": "emp-009",
+    "date": "2026-06-16",
+    "status": "holiday",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00253",
+    "employeeId": "emp-009",
+    "date": "2026-06-17",
+    "status": "present",
+    "checkIn": "2026-06-17T08:55:00",
+    "checkOut": "2026-06-17T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00254",
+    "employeeId": "emp-009",
+    "date": "2026-06-18",
+    "status": "absent",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00255",
+    "employeeId": "emp-009",
+    "date": "2026-06-19",
+    "status": "present",
+    "checkIn": "2026-06-19T08:55:00",
+    "checkOut": "2026-06-19T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00256",
+    "employeeId": "emp-009",
+    "date": "2026-06-20",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00257",
+    "employeeId": "emp-009",
+    "date": "2026-06-21",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00258",
+    "employeeId": "emp-009",
+    "date": "2026-06-22",
+    "status": "present",
+    "checkIn": "2026-06-22T08:55:00",
+    "checkOut": "2026-06-22T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00259",
+    "employeeId": "emp-009",
+    "date": "2026-06-23",
+    "status": "present",
+    "checkIn": "2026-06-23T08:55:00",
+    "checkOut": "2026-06-23T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00260",
+    "employeeId": "emp-009",
+    "date": "2026-06-24",
+    "status": "present",
+    "checkIn": "2026-06-24T08:55:00",
+    "checkOut": "2026-06-24T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00261",
+    "employeeId": "emp-009",
+    "date": "2026-06-25",
+    "status": "present",
+    "checkIn": "2026-06-25T08:55:00",
+    "checkOut": "2026-06-25T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00262",
+    "employeeId": "emp-009",
+    "date": "2026-06-26",
+    "status": "present",
+    "checkIn": "2026-06-26T08:55:00",
+    "checkOut": "2026-06-26T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00263",
+    "employeeId": "emp-009",
+    "date": "2026-06-27",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00264",
+    "employeeId": "emp-009",
+    "date": "2026-06-28",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00265",
+    "employeeId": "emp-009",
+    "date": "2026-06-29",
+    "status": "half-day",
+    "checkIn": "2026-06-29T09:00:00",
+    "checkOut": "2026-06-29T13:00:00",
+    "hoursWorked": 4
+  },
+  {
+    "id": "att-00266",
+    "employeeId": "emp-009",
+    "date": "2026-06-30",
+    "status": "present",
+    "checkIn": "2026-06-30T08:55:00",
+    "checkOut": "2026-06-30T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00267",
+    "employeeId": "emp-009",
+    "date": "2026-07-01",
+    "status": "present",
+    "checkIn": "2026-07-01T08:55:00",
+    "checkOut": "2026-07-01T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00268",
+    "employeeId": "emp-009",
+    "date": "2026-07-02",
+    "status": "late",
+    "checkIn": "2026-07-02T09:36:00",
+    "checkOut": "2026-07-02T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00269",
+    "employeeId": "emp-009",
+    "date": "2026-07-03",
+    "status": "present",
+    "checkIn": "2026-07-03T08:55:00",
+    "checkOut": "2026-07-03T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00270",
+    "employeeId": "emp-009",
+    "date": "2026-07-04",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00271",
+    "employeeId": "emp-010",
+    "date": "2026-06-05",
+    "status": "present",
+    "checkIn": "2026-06-05T08:55:00",
+    "checkOut": "2026-06-05T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00272",
+    "employeeId": "emp-010",
+    "date": "2026-06-06",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00273",
+    "employeeId": "emp-010",
+    "date": "2026-06-07",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00274",
+    "employeeId": "emp-010",
+    "date": "2026-06-08",
+    "status": "present",
+    "checkIn": "2026-06-08T08:55:00",
+    "checkOut": "2026-06-08T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00275",
+    "employeeId": "emp-010",
+    "date": "2026-06-09",
+    "status": "half-day",
+    "checkIn": "2026-06-09T09:00:00",
+    "checkOut": "2026-06-09T13:00:00",
+    "hoursWorked": 4
+  },
+  {
+    "id": "att-00276",
+    "employeeId": "emp-010",
+    "date": "2026-06-10",
+    "status": "present",
+    "checkIn": "2026-06-10T08:55:00",
+    "checkOut": "2026-06-10T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00277",
+    "employeeId": "emp-010",
+    "date": "2026-06-11",
+    "status": "present",
+    "checkIn": "2026-06-11T08:55:00",
+    "checkOut": "2026-06-11T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00278",
+    "employeeId": "emp-010",
+    "date": "2026-06-12",
+    "status": "late",
+    "checkIn": "2026-06-12T09:36:00",
+    "checkOut": "2026-06-12T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00279",
+    "employeeId": "emp-010",
+    "date": "2026-06-13",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00280",
+    "employeeId": "emp-010",
+    "date": "2026-06-14",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00281",
+    "employeeId": "emp-010",
+    "date": "2026-06-15",
+    "status": "late",
+    "checkIn": "2026-06-15T09:33:00",
+    "checkOut": "2026-06-15T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00282",
+    "employeeId": "emp-010",
+    "date": "2026-06-16",
+    "status": "holiday",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00283",
+    "employeeId": "emp-010",
+    "date": "2026-06-17",
+    "status": "present",
+    "checkIn": "2026-06-17T08:55:00",
+    "checkOut": "2026-06-17T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00284",
+    "employeeId": "emp-010",
+    "date": "2026-06-18",
+    "status": "absent",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00285",
+    "employeeId": "emp-010",
+    "date": "2026-06-19",
+    "status": "present",
+    "checkIn": "2026-06-19T08:55:00",
+    "checkOut": "2026-06-19T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00286",
+    "employeeId": "emp-010",
+    "date": "2026-06-20",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00287",
+    "employeeId": "emp-010",
+    "date": "2026-06-21",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00288",
+    "employeeId": "emp-010",
+    "date": "2026-06-22",
+    "status": "present",
+    "checkIn": "2026-06-22T08:55:00",
+    "checkOut": "2026-06-22T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00289",
+    "employeeId": "emp-010",
+    "date": "2026-06-23",
+    "status": "present",
+    "checkIn": "2026-06-23T08:55:00",
+    "checkOut": "2026-06-23T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00290",
+    "employeeId": "emp-010",
+    "date": "2026-06-24",
+    "status": "present",
+    "checkIn": "2026-06-24T08:55:00",
+    "checkOut": "2026-06-24T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00291",
+    "employeeId": "emp-010",
+    "date": "2026-06-25",
+    "status": "present",
+    "checkIn": "2026-06-25T08:55:00",
+    "checkOut": "2026-06-25T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00292",
+    "employeeId": "emp-010",
+    "date": "2026-06-26",
+    "status": "present",
+    "checkIn": "2026-06-26T08:55:00",
+    "checkOut": "2026-06-26T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00293",
+    "employeeId": "emp-010",
+    "date": "2026-06-27",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00294",
+    "employeeId": "emp-010",
+    "date": "2026-06-28",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00295",
+    "employeeId": "emp-010",
+    "date": "2026-06-29",
+    "status": "half-day",
+    "checkIn": "2026-06-29T09:00:00",
+    "checkOut": "2026-06-29T13:00:00",
+    "hoursWorked": 4
+  },
+  {
+    "id": "att-00296",
+    "employeeId": "emp-010",
+    "date": "2026-06-30",
+    "status": "present",
+    "checkIn": "2026-06-30T08:55:00",
+    "checkOut": "2026-06-30T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00297",
+    "employeeId": "emp-010",
+    "date": "2026-07-01",
+    "status": "present",
+    "checkIn": "2026-07-01T08:55:00",
+    "checkOut": "2026-07-01T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00298",
+    "employeeId": "emp-010",
+    "date": "2026-07-02",
+    "status": "late",
+    "checkIn": "2026-07-02T09:36:00",
+    "checkOut": "2026-07-02T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00299",
+    "employeeId": "emp-010",
+    "date": "2026-07-03",
+    "status": "present",
+    "checkIn": "2026-07-03T08:55:00",
+    "checkOut": "2026-07-03T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00300",
+    "employeeId": "emp-010",
+    "date": "2026-07-04",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00301",
+    "employeeId": "emp-011",
+    "date": "2026-06-05",
+    "status": "present",
+    "checkIn": "2026-06-05T08:55:00",
+    "checkOut": "2026-06-05T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00302",
+    "employeeId": "emp-011",
+    "date": "2026-06-06",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00303",
+    "employeeId": "emp-011",
+    "date": "2026-06-07",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00304",
+    "employeeId": "emp-011",
+    "date": "2026-06-08",
+    "status": "present",
+    "checkIn": "2026-06-08T08:55:00",
+    "checkOut": "2026-06-08T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00305",
+    "employeeId": "emp-011",
+    "date": "2026-06-09",
+    "status": "half-day",
+    "checkIn": "2026-06-09T09:00:00",
+    "checkOut": "2026-06-09T13:00:00",
+    "hoursWorked": 4
+  },
+  {
+    "id": "att-00306",
+    "employeeId": "emp-011",
+    "date": "2026-06-10",
+    "status": "present",
+    "checkIn": "2026-06-10T08:55:00",
+    "checkOut": "2026-06-10T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00307",
+    "employeeId": "emp-011",
+    "date": "2026-06-11",
+    "status": "present",
+    "checkIn": "2026-06-11T08:55:00",
+    "checkOut": "2026-06-11T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00308",
+    "employeeId": "emp-011",
+    "date": "2026-06-12",
+    "status": "late",
+    "checkIn": "2026-06-12T09:36:00",
+    "checkOut": "2026-06-12T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00309",
+    "employeeId": "emp-011",
+    "date": "2026-06-13",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00310",
+    "employeeId": "emp-011",
+    "date": "2026-06-14",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00311",
+    "employeeId": "emp-011",
+    "date": "2026-06-15",
+    "status": "late",
+    "checkIn": "2026-06-15T09:33:00",
+    "checkOut": "2026-06-15T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00312",
+    "employeeId": "emp-011",
+    "date": "2026-06-16",
+    "status": "holiday",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00313",
+    "employeeId": "emp-011",
+    "date": "2026-06-17",
+    "status": "present",
+    "checkIn": "2026-06-17T08:55:00",
+    "checkOut": "2026-06-17T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00314",
+    "employeeId": "emp-011",
+    "date": "2026-06-18",
+    "status": "absent",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00315",
+    "employeeId": "emp-011",
+    "date": "2026-06-19",
+    "status": "present",
+    "checkIn": "2026-06-19T08:55:00",
+    "checkOut": "2026-06-19T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00316",
+    "employeeId": "emp-011",
+    "date": "2026-06-20",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00317",
+    "employeeId": "emp-011",
+    "date": "2026-06-21",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00318",
+    "employeeId": "emp-011",
+    "date": "2026-06-22",
+    "status": "present",
+    "checkIn": "2026-06-22T08:55:00",
+    "checkOut": "2026-06-22T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00319",
+    "employeeId": "emp-011",
+    "date": "2026-06-23",
+    "status": "present",
+    "checkIn": "2026-06-23T08:55:00",
+    "checkOut": "2026-06-23T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00320",
+    "employeeId": "emp-011",
+    "date": "2026-06-24",
+    "status": "present",
+    "checkIn": "2026-06-24T08:55:00",
+    "checkOut": "2026-06-24T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00321",
+    "employeeId": "emp-011",
+    "date": "2026-06-25",
+    "status": "present",
+    "checkIn": "2026-06-25T08:55:00",
+    "checkOut": "2026-06-25T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00322",
+    "employeeId": "emp-011",
+    "date": "2026-06-26",
+    "status": "present",
+    "checkIn": "2026-06-26T08:55:00",
+    "checkOut": "2026-06-26T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00323",
+    "employeeId": "emp-011",
+    "date": "2026-06-27",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00324",
+    "employeeId": "emp-011",
+    "date": "2026-06-28",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00325",
+    "employeeId": "emp-011",
+    "date": "2026-06-29",
+    "status": "half-day",
+    "checkIn": "2026-06-29T09:00:00",
+    "checkOut": "2026-06-29T13:00:00",
+    "hoursWorked": 4
+  },
+  {
+    "id": "att-00326",
+    "employeeId": "emp-011",
+    "date": "2026-06-30",
+    "status": "present",
+    "checkIn": "2026-06-30T08:55:00",
+    "checkOut": "2026-06-30T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00327",
+    "employeeId": "emp-011",
+    "date": "2026-07-01",
+    "status": "present",
+    "checkIn": "2026-07-01T08:55:00",
+    "checkOut": "2026-07-01T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00328",
+    "employeeId": "emp-011",
+    "date": "2026-07-02",
+    "status": "late",
+    "checkIn": "2026-07-02T09:36:00",
+    "checkOut": "2026-07-02T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00329",
+    "employeeId": "emp-011",
+    "date": "2026-07-03",
+    "status": "present",
+    "checkIn": "2026-07-03T08:55:00",
+    "checkOut": "2026-07-03T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00330",
+    "employeeId": "emp-011",
+    "date": "2026-07-04",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00331",
+    "employeeId": "emp-012",
+    "date": "2026-06-05",
+    "status": "present",
+    "checkIn": "2026-06-05T08:55:00",
+    "checkOut": "2026-06-05T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00332",
+    "employeeId": "emp-012",
+    "date": "2026-06-06",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00333",
+    "employeeId": "emp-012",
+    "date": "2026-06-07",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00334",
+    "employeeId": "emp-012",
+    "date": "2026-06-08",
+    "status": "present",
+    "checkIn": "2026-06-08T08:55:00",
+    "checkOut": "2026-06-08T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00335",
+    "employeeId": "emp-012",
+    "date": "2026-06-09",
+    "status": "half-day",
+    "checkIn": "2026-06-09T09:00:00",
+    "checkOut": "2026-06-09T13:00:00",
+    "hoursWorked": 4
+  },
+  {
+    "id": "att-00336",
+    "employeeId": "emp-012",
+    "date": "2026-06-10",
+    "status": "present",
+    "checkIn": "2026-06-10T08:55:00",
+    "checkOut": "2026-06-10T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00337",
+    "employeeId": "emp-012",
+    "date": "2026-06-11",
+    "status": "present",
+    "checkIn": "2026-06-11T08:55:00",
+    "checkOut": "2026-06-11T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00338",
+    "employeeId": "emp-012",
+    "date": "2026-06-12",
+    "status": "late",
+    "checkIn": "2026-06-12T09:36:00",
+    "checkOut": "2026-06-12T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00339",
+    "employeeId": "emp-012",
+    "date": "2026-06-13",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00340",
+    "employeeId": "emp-012",
+    "date": "2026-06-14",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00341",
+    "employeeId": "emp-012",
+    "date": "2026-06-15",
+    "status": "late",
+    "checkIn": "2026-06-15T09:33:00",
+    "checkOut": "2026-06-15T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00342",
+    "employeeId": "emp-012",
+    "date": "2026-06-16",
+    "status": "holiday",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00343",
+    "employeeId": "emp-012",
+    "date": "2026-06-17",
+    "status": "present",
+    "checkIn": "2026-06-17T08:55:00",
+    "checkOut": "2026-06-17T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00344",
+    "employeeId": "emp-012",
+    "date": "2026-06-18",
+    "status": "absent",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00345",
+    "employeeId": "emp-012",
+    "date": "2026-06-19",
+    "status": "present",
+    "checkIn": "2026-06-19T08:55:00",
+    "checkOut": "2026-06-19T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00346",
+    "employeeId": "emp-012",
+    "date": "2026-06-20",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00347",
+    "employeeId": "emp-012",
+    "date": "2026-06-21",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00348",
+    "employeeId": "emp-012",
+    "date": "2026-06-22",
+    "status": "present",
+    "checkIn": "2026-06-22T08:55:00",
+    "checkOut": "2026-06-22T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00349",
+    "employeeId": "emp-012",
+    "date": "2026-06-23",
+    "status": "present",
+    "checkIn": "2026-06-23T08:55:00",
+    "checkOut": "2026-06-23T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00350",
+    "employeeId": "emp-012",
+    "date": "2026-06-24",
+    "status": "present",
+    "checkIn": "2026-06-24T08:55:00",
+    "checkOut": "2026-06-24T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00351",
+    "employeeId": "emp-012",
+    "date": "2026-06-25",
+    "status": "present",
+    "checkIn": "2026-06-25T08:55:00",
+    "checkOut": "2026-06-25T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00352",
+    "employeeId": "emp-012",
+    "date": "2026-06-26",
+    "status": "present",
+    "checkIn": "2026-06-26T08:55:00",
+    "checkOut": "2026-06-26T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00353",
+    "employeeId": "emp-012",
+    "date": "2026-06-27",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00354",
+    "employeeId": "emp-012",
+    "date": "2026-06-28",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00355",
+    "employeeId": "emp-012",
+    "date": "2026-06-29",
+    "status": "half-day",
+    "checkIn": "2026-06-29T09:00:00",
+    "checkOut": "2026-06-29T13:00:00",
+    "hoursWorked": 4
+  },
+  {
+    "id": "att-00356",
+    "employeeId": "emp-012",
+    "date": "2026-06-30",
+    "status": "present",
+    "checkIn": "2026-06-30T08:55:00",
+    "checkOut": "2026-06-30T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00357",
+    "employeeId": "emp-012",
+    "date": "2026-07-01",
+    "status": "present",
+    "checkIn": "2026-07-01T08:55:00",
+    "checkOut": "2026-07-01T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00358",
+    "employeeId": "emp-012",
+    "date": "2026-07-02",
+    "status": "late",
+    "checkIn": "2026-07-02T09:36:00",
+    "checkOut": "2026-07-02T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00359",
+    "employeeId": "emp-012",
+    "date": "2026-07-03",
+    "status": "present",
+    "checkIn": "2026-07-03T08:55:00",
+    "checkOut": "2026-07-03T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00360",
+    "employeeId": "emp-012",
+    "date": "2026-07-04",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00361",
+    "employeeId": "emp-013",
+    "date": "2026-06-05",
+    "status": "present",
+    "checkIn": "2026-06-05T08:55:00",
+    "checkOut": "2026-06-05T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00362",
+    "employeeId": "emp-013",
+    "date": "2026-06-06",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00363",
+    "employeeId": "emp-013",
+    "date": "2026-06-07",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00364",
+    "employeeId": "emp-013",
+    "date": "2026-06-08",
+    "status": "present",
+    "checkIn": "2026-06-08T08:55:00",
+    "checkOut": "2026-06-08T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00365",
+    "employeeId": "emp-013",
+    "date": "2026-06-09",
+    "status": "half-day",
+    "checkIn": "2026-06-09T09:00:00",
+    "checkOut": "2026-06-09T13:00:00",
+    "hoursWorked": 4
+  },
+  {
+    "id": "att-00366",
+    "employeeId": "emp-013",
+    "date": "2026-06-10",
+    "status": "present",
+    "checkIn": "2026-06-10T08:55:00",
+    "checkOut": "2026-06-10T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00367",
+    "employeeId": "emp-013",
+    "date": "2026-06-11",
+    "status": "present",
+    "checkIn": "2026-06-11T08:55:00",
+    "checkOut": "2026-06-11T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00368",
+    "employeeId": "emp-013",
+    "date": "2026-06-12",
+    "status": "late",
+    "checkIn": "2026-06-12T09:36:00",
+    "checkOut": "2026-06-12T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00369",
+    "employeeId": "emp-013",
+    "date": "2026-06-13",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00370",
+    "employeeId": "emp-013",
+    "date": "2026-06-14",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00371",
+    "employeeId": "emp-013",
+    "date": "2026-06-15",
+    "status": "late",
+    "checkIn": "2026-06-15T09:33:00",
+    "checkOut": "2026-06-15T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00372",
+    "employeeId": "emp-013",
+    "date": "2026-06-16",
+    "status": "holiday",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00373",
+    "employeeId": "emp-013",
+    "date": "2026-06-17",
+    "status": "present",
+    "checkIn": "2026-06-17T08:55:00",
+    "checkOut": "2026-06-17T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00374",
+    "employeeId": "emp-013",
+    "date": "2026-06-18",
+    "status": "absent",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00375",
+    "employeeId": "emp-013",
+    "date": "2026-06-19",
+    "status": "present",
+    "checkIn": "2026-06-19T08:55:00",
+    "checkOut": "2026-06-19T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00376",
+    "employeeId": "emp-013",
+    "date": "2026-06-20",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00377",
+    "employeeId": "emp-013",
+    "date": "2026-06-21",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00378",
+    "employeeId": "emp-013",
+    "date": "2026-06-22",
+    "status": "present",
+    "checkIn": "2026-06-22T08:55:00",
+    "checkOut": "2026-06-22T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00379",
+    "employeeId": "emp-013",
+    "date": "2026-06-23",
+    "status": "present",
+    "checkIn": "2026-06-23T08:55:00",
+    "checkOut": "2026-06-23T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00380",
+    "employeeId": "emp-013",
+    "date": "2026-06-24",
+    "status": "present",
+    "checkIn": "2026-06-24T08:55:00",
+    "checkOut": "2026-06-24T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00381",
+    "employeeId": "emp-013",
+    "date": "2026-06-25",
+    "status": "present",
+    "checkIn": "2026-06-25T08:55:00",
+    "checkOut": "2026-06-25T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00382",
+    "employeeId": "emp-013",
+    "date": "2026-06-26",
+    "status": "present",
+    "checkIn": "2026-06-26T08:55:00",
+    "checkOut": "2026-06-26T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00383",
+    "employeeId": "emp-013",
+    "date": "2026-06-27",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00384",
+    "employeeId": "emp-013",
+    "date": "2026-06-28",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00385",
+    "employeeId": "emp-013",
+    "date": "2026-06-29",
+    "status": "half-day",
+    "checkIn": "2026-06-29T09:00:00",
+    "checkOut": "2026-06-29T13:00:00",
+    "hoursWorked": 4
+  },
+  {
+    "id": "att-00386",
+    "employeeId": "emp-013",
+    "date": "2026-06-30",
+    "status": "present",
+    "checkIn": "2026-06-30T08:55:00",
+    "checkOut": "2026-06-30T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00387",
+    "employeeId": "emp-013",
+    "date": "2026-07-01",
+    "status": "present",
+    "checkIn": "2026-07-01T08:55:00",
+    "checkOut": "2026-07-01T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00388",
+    "employeeId": "emp-013",
+    "date": "2026-07-02",
+    "status": "late",
+    "checkIn": "2026-07-02T09:36:00",
+    "checkOut": "2026-07-02T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00389",
+    "employeeId": "emp-013",
+    "date": "2026-07-03",
+    "status": "present",
+    "checkIn": "2026-07-03T08:55:00",
+    "checkOut": "2026-07-03T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00390",
+    "employeeId": "emp-013",
+    "date": "2026-07-04",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00391",
+    "employeeId": "emp-014",
+    "date": "2026-06-05",
+    "status": "present",
+    "checkIn": "2026-06-05T08:55:00",
+    "checkOut": "2026-06-05T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00392",
+    "employeeId": "emp-014",
+    "date": "2026-06-06",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00393",
+    "employeeId": "emp-014",
+    "date": "2026-06-07",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00394",
+    "employeeId": "emp-014",
+    "date": "2026-06-08",
+    "status": "present",
+    "checkIn": "2026-06-08T08:55:00",
+    "checkOut": "2026-06-08T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00395",
+    "employeeId": "emp-014",
+    "date": "2026-06-09",
+    "status": "half-day",
+    "checkIn": "2026-06-09T09:00:00",
+    "checkOut": "2026-06-09T13:00:00",
+    "hoursWorked": 4
+  },
+  {
+    "id": "att-00396",
+    "employeeId": "emp-014",
+    "date": "2026-06-10",
+    "status": "present",
+    "checkIn": "2026-06-10T08:55:00",
+    "checkOut": "2026-06-10T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00397",
+    "employeeId": "emp-014",
+    "date": "2026-06-11",
+    "status": "present",
+    "checkIn": "2026-06-11T08:55:00",
+    "checkOut": "2026-06-11T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00398",
+    "employeeId": "emp-014",
+    "date": "2026-06-12",
+    "status": "late",
+    "checkIn": "2026-06-12T09:36:00",
+    "checkOut": "2026-06-12T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00399",
+    "employeeId": "emp-014",
+    "date": "2026-06-13",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00400",
+    "employeeId": "emp-014",
+    "date": "2026-06-14",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00401",
+    "employeeId": "emp-014",
+    "date": "2026-06-15",
+    "status": "late",
+    "checkIn": "2026-06-15T09:33:00",
+    "checkOut": "2026-06-15T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00402",
+    "employeeId": "emp-014",
+    "date": "2026-06-16",
+    "status": "holiday",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00403",
+    "employeeId": "emp-014",
+    "date": "2026-06-17",
+    "status": "present",
+    "checkIn": "2026-06-17T08:55:00",
+    "checkOut": "2026-06-17T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00404",
+    "employeeId": "emp-014",
+    "date": "2026-06-18",
+    "status": "absent",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00405",
+    "employeeId": "emp-014",
+    "date": "2026-06-19",
+    "status": "present",
+    "checkIn": "2026-06-19T08:55:00",
+    "checkOut": "2026-06-19T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00406",
+    "employeeId": "emp-014",
+    "date": "2026-06-20",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00407",
+    "employeeId": "emp-014",
+    "date": "2026-06-21",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00408",
+    "employeeId": "emp-014",
+    "date": "2026-06-22",
+    "status": "present",
+    "checkIn": "2026-06-22T08:55:00",
+    "checkOut": "2026-06-22T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00409",
+    "employeeId": "emp-014",
+    "date": "2026-06-23",
+    "status": "present",
+    "checkIn": "2026-06-23T08:55:00",
+    "checkOut": "2026-06-23T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00410",
+    "employeeId": "emp-014",
+    "date": "2026-06-24",
+    "status": "present",
+    "checkIn": "2026-06-24T08:55:00",
+    "checkOut": "2026-06-24T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00411",
+    "employeeId": "emp-014",
+    "date": "2026-06-25",
+    "status": "present",
+    "checkIn": "2026-06-25T08:55:00",
+    "checkOut": "2026-06-25T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00412",
+    "employeeId": "emp-014",
+    "date": "2026-06-26",
+    "status": "present",
+    "checkIn": "2026-06-26T08:55:00",
+    "checkOut": "2026-06-26T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00413",
+    "employeeId": "emp-014",
+    "date": "2026-06-27",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00414",
+    "employeeId": "emp-014",
+    "date": "2026-06-28",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00415",
+    "employeeId": "emp-014",
+    "date": "2026-06-29",
+    "status": "half-day",
+    "checkIn": "2026-06-29T09:00:00",
+    "checkOut": "2026-06-29T13:00:00",
+    "hoursWorked": 4
+  },
+  {
+    "id": "att-00416",
+    "employeeId": "emp-014",
+    "date": "2026-06-30",
+    "status": "present",
+    "checkIn": "2026-06-30T08:55:00",
+    "checkOut": "2026-06-30T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00417",
+    "employeeId": "emp-014",
+    "date": "2026-07-01",
+    "status": "present",
+    "checkIn": "2026-07-01T08:55:00",
+    "checkOut": "2026-07-01T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00418",
+    "employeeId": "emp-014",
+    "date": "2026-07-02",
+    "status": "late",
+    "checkIn": "2026-07-02T09:36:00",
+    "checkOut": "2026-07-02T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00419",
+    "employeeId": "emp-014",
+    "date": "2026-07-03",
+    "status": "present",
+    "checkIn": "2026-07-03T08:55:00",
+    "checkOut": "2026-07-03T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00420",
+    "employeeId": "emp-014",
+    "date": "2026-07-04",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00421",
+    "employeeId": "emp-015",
+    "date": "2026-06-05",
+    "status": "present",
+    "checkIn": "2026-06-05T08:55:00",
+    "checkOut": "2026-06-05T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00422",
+    "employeeId": "emp-015",
+    "date": "2026-06-06",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00423",
+    "employeeId": "emp-015",
+    "date": "2026-06-07",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00424",
+    "employeeId": "emp-015",
+    "date": "2026-06-08",
+    "status": "present",
+    "checkIn": "2026-06-08T08:55:00",
+    "checkOut": "2026-06-08T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00425",
+    "employeeId": "emp-015",
+    "date": "2026-06-09",
+    "status": "half-day",
+    "checkIn": "2026-06-09T09:00:00",
+    "checkOut": "2026-06-09T13:00:00",
+    "hoursWorked": 4
+  },
+  {
+    "id": "att-00426",
+    "employeeId": "emp-015",
+    "date": "2026-06-10",
+    "status": "present",
+    "checkIn": "2026-06-10T08:55:00",
+    "checkOut": "2026-06-10T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00427",
+    "employeeId": "emp-015",
+    "date": "2026-06-11",
+    "status": "present",
+    "checkIn": "2026-06-11T08:55:00",
+    "checkOut": "2026-06-11T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00428",
+    "employeeId": "emp-015",
+    "date": "2026-06-12",
+    "status": "late",
+    "checkIn": "2026-06-12T09:36:00",
+    "checkOut": "2026-06-12T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00429",
+    "employeeId": "emp-015",
+    "date": "2026-06-13",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00430",
+    "employeeId": "emp-015",
+    "date": "2026-06-14",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00431",
+    "employeeId": "emp-015",
+    "date": "2026-06-15",
+    "status": "late",
+    "checkIn": "2026-06-15T09:33:00",
+    "checkOut": "2026-06-15T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00432",
+    "employeeId": "emp-015",
+    "date": "2026-06-16",
+    "status": "holiday",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00433",
+    "employeeId": "emp-015",
+    "date": "2026-06-17",
+    "status": "present",
+    "checkIn": "2026-06-17T08:55:00",
+    "checkOut": "2026-06-17T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00434",
+    "employeeId": "emp-015",
+    "date": "2026-06-18",
+    "status": "absent",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00435",
+    "employeeId": "emp-015",
+    "date": "2026-06-19",
+    "status": "present",
+    "checkIn": "2026-06-19T08:55:00",
+    "checkOut": "2026-06-19T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00436",
+    "employeeId": "emp-015",
+    "date": "2026-06-20",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00437",
+    "employeeId": "emp-015",
+    "date": "2026-06-21",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00438",
+    "employeeId": "emp-015",
+    "date": "2026-06-22",
+    "status": "present",
+    "checkIn": "2026-06-22T08:55:00",
+    "checkOut": "2026-06-22T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00439",
+    "employeeId": "emp-015",
+    "date": "2026-06-23",
+    "status": "present",
+    "checkIn": "2026-06-23T08:55:00",
+    "checkOut": "2026-06-23T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00440",
+    "employeeId": "emp-015",
+    "date": "2026-06-24",
+    "status": "present",
+    "checkIn": "2026-06-24T08:55:00",
+    "checkOut": "2026-06-24T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00441",
+    "employeeId": "emp-015",
+    "date": "2026-06-25",
+    "status": "present",
+    "checkIn": "2026-06-25T08:55:00",
+    "checkOut": "2026-06-25T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00442",
+    "employeeId": "emp-015",
+    "date": "2026-06-26",
+    "status": "present",
+    "checkIn": "2026-06-26T08:55:00",
+    "checkOut": "2026-06-26T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00443",
+    "employeeId": "emp-015",
+    "date": "2026-06-27",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00444",
+    "employeeId": "emp-015",
+    "date": "2026-06-28",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00445",
+    "employeeId": "emp-015",
+    "date": "2026-06-29",
+    "status": "half-day",
+    "checkIn": "2026-06-29T09:00:00",
+    "checkOut": "2026-06-29T13:00:00",
+    "hoursWorked": 4
+  },
+  {
+    "id": "att-00446",
+    "employeeId": "emp-015",
+    "date": "2026-06-30",
+    "status": "present",
+    "checkIn": "2026-06-30T08:55:00",
+    "checkOut": "2026-06-30T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00447",
+    "employeeId": "emp-015",
+    "date": "2026-07-01",
+    "status": "present",
+    "checkIn": "2026-07-01T08:55:00",
+    "checkOut": "2026-07-01T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00448",
+    "employeeId": "emp-015",
+    "date": "2026-07-02",
+    "status": "late",
+    "checkIn": "2026-07-02T09:36:00",
+    "checkOut": "2026-07-02T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00449",
+    "employeeId": "emp-015",
+    "date": "2026-07-03",
+    "status": "present",
+    "checkIn": "2026-07-03T08:55:00",
+    "checkOut": "2026-07-03T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00450",
+    "employeeId": "emp-015",
+    "date": "2026-07-04",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00451",
+    "employeeId": "emp-016",
+    "date": "2026-06-05",
+    "status": "present",
+    "checkIn": "2026-06-05T08:55:00",
+    "checkOut": "2026-06-05T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00452",
+    "employeeId": "emp-016",
+    "date": "2026-06-06",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00453",
+    "employeeId": "emp-016",
+    "date": "2026-06-07",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00454",
+    "employeeId": "emp-016",
+    "date": "2026-06-08",
+    "status": "present",
+    "checkIn": "2026-06-08T08:55:00",
+    "checkOut": "2026-06-08T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00455",
+    "employeeId": "emp-016",
+    "date": "2026-06-09",
+    "status": "half-day",
+    "checkIn": "2026-06-09T09:00:00",
+    "checkOut": "2026-06-09T13:00:00",
+    "hoursWorked": 4
+  },
+  {
+    "id": "att-00456",
+    "employeeId": "emp-016",
+    "date": "2026-06-10",
+    "status": "present",
+    "checkIn": "2026-06-10T08:55:00",
+    "checkOut": "2026-06-10T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00457",
+    "employeeId": "emp-016",
+    "date": "2026-06-11",
+    "status": "present",
+    "checkIn": "2026-06-11T08:55:00",
+    "checkOut": "2026-06-11T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00458",
+    "employeeId": "emp-016",
+    "date": "2026-06-12",
+    "status": "late",
+    "checkIn": "2026-06-12T09:36:00",
+    "checkOut": "2026-06-12T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00459",
+    "employeeId": "emp-016",
+    "date": "2026-06-13",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00460",
+    "employeeId": "emp-016",
+    "date": "2026-06-14",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00461",
+    "employeeId": "emp-016",
+    "date": "2026-06-15",
+    "status": "late",
+    "checkIn": "2026-06-15T09:33:00",
+    "checkOut": "2026-06-15T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00462",
+    "employeeId": "emp-016",
+    "date": "2026-06-16",
+    "status": "holiday",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00463",
+    "employeeId": "emp-016",
+    "date": "2026-06-17",
+    "status": "present",
+    "checkIn": "2026-06-17T08:55:00",
+    "checkOut": "2026-06-17T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00464",
+    "employeeId": "emp-016",
+    "date": "2026-06-18",
+    "status": "absent",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00465",
+    "employeeId": "emp-016",
+    "date": "2026-06-19",
+    "status": "present",
+    "checkIn": "2026-06-19T08:55:00",
+    "checkOut": "2026-06-19T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00466",
+    "employeeId": "emp-016",
+    "date": "2026-06-20",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00467",
+    "employeeId": "emp-016",
+    "date": "2026-06-21",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00468",
+    "employeeId": "emp-016",
+    "date": "2026-06-22",
+    "status": "present",
+    "checkIn": "2026-06-22T08:55:00",
+    "checkOut": "2026-06-22T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00469",
+    "employeeId": "emp-016",
+    "date": "2026-06-23",
+    "status": "present",
+    "checkIn": "2026-06-23T08:55:00",
+    "checkOut": "2026-06-23T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00470",
+    "employeeId": "emp-016",
+    "date": "2026-06-24",
+    "status": "present",
+    "checkIn": "2026-06-24T08:55:00",
+    "checkOut": "2026-06-24T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00471",
+    "employeeId": "emp-016",
+    "date": "2026-06-25",
+    "status": "present",
+    "checkIn": "2026-06-25T08:55:00",
+    "checkOut": "2026-06-25T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00472",
+    "employeeId": "emp-016",
+    "date": "2026-06-26",
+    "status": "present",
+    "checkIn": "2026-06-26T08:55:00",
+    "checkOut": "2026-06-26T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00473",
+    "employeeId": "emp-016",
+    "date": "2026-06-27",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00474",
+    "employeeId": "emp-016",
+    "date": "2026-06-28",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00475",
+    "employeeId": "emp-016",
+    "date": "2026-06-29",
+    "status": "half-day",
+    "checkIn": "2026-06-29T09:00:00",
+    "checkOut": "2026-06-29T13:00:00",
+    "hoursWorked": 4
+  },
+  {
+    "id": "att-00476",
+    "employeeId": "emp-016",
+    "date": "2026-06-30",
+    "status": "present",
+    "checkIn": "2026-06-30T08:55:00",
+    "checkOut": "2026-06-30T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00477",
+    "employeeId": "emp-016",
+    "date": "2026-07-01",
+    "status": "present",
+    "checkIn": "2026-07-01T08:55:00",
+    "checkOut": "2026-07-01T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00478",
+    "employeeId": "emp-016",
+    "date": "2026-07-02",
+    "status": "late",
+    "checkIn": "2026-07-02T09:36:00",
+    "checkOut": "2026-07-02T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00479",
+    "employeeId": "emp-016",
+    "date": "2026-07-03",
+    "status": "present",
+    "checkIn": "2026-07-03T08:55:00",
+    "checkOut": "2026-07-03T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00480",
+    "employeeId": "emp-016",
+    "date": "2026-07-04",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00481",
+    "employeeId": "emp-017",
+    "date": "2026-06-05",
+    "status": "present",
+    "checkIn": "2026-06-05T08:55:00",
+    "checkOut": "2026-06-05T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00482",
+    "employeeId": "emp-017",
+    "date": "2026-06-06",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00483",
+    "employeeId": "emp-017",
+    "date": "2026-06-07",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00484",
+    "employeeId": "emp-017",
+    "date": "2026-06-08",
+    "status": "present",
+    "checkIn": "2026-06-08T08:55:00",
+    "checkOut": "2026-06-08T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00485",
+    "employeeId": "emp-017",
+    "date": "2026-06-09",
+    "status": "half-day",
+    "checkIn": "2026-06-09T09:00:00",
+    "checkOut": "2026-06-09T13:00:00",
+    "hoursWorked": 4
+  },
+  {
+    "id": "att-00486",
+    "employeeId": "emp-017",
+    "date": "2026-06-10",
+    "status": "present",
+    "checkIn": "2026-06-10T08:55:00",
+    "checkOut": "2026-06-10T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00487",
+    "employeeId": "emp-017",
+    "date": "2026-06-11",
+    "status": "present",
+    "checkIn": "2026-06-11T08:55:00",
+    "checkOut": "2026-06-11T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00488",
+    "employeeId": "emp-017",
+    "date": "2026-06-12",
+    "status": "late",
+    "checkIn": "2026-06-12T09:36:00",
+    "checkOut": "2026-06-12T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00489",
+    "employeeId": "emp-017",
+    "date": "2026-06-13",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00490",
+    "employeeId": "emp-017",
+    "date": "2026-06-14",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00491",
+    "employeeId": "emp-017",
+    "date": "2026-06-15",
+    "status": "late",
+    "checkIn": "2026-06-15T09:33:00",
+    "checkOut": "2026-06-15T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00492",
+    "employeeId": "emp-017",
+    "date": "2026-06-16",
+    "status": "holiday",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00493",
+    "employeeId": "emp-017",
+    "date": "2026-06-17",
+    "status": "present",
+    "checkIn": "2026-06-17T08:55:00",
+    "checkOut": "2026-06-17T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00494",
+    "employeeId": "emp-017",
+    "date": "2026-06-18",
+    "status": "absent",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00495",
+    "employeeId": "emp-017",
+    "date": "2026-06-19",
+    "status": "present",
+    "checkIn": "2026-06-19T08:55:00",
+    "checkOut": "2026-06-19T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00496",
+    "employeeId": "emp-017",
+    "date": "2026-06-20",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00497",
+    "employeeId": "emp-017",
+    "date": "2026-06-21",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00498",
+    "employeeId": "emp-017",
+    "date": "2026-06-22",
+    "status": "present",
+    "checkIn": "2026-06-22T08:55:00",
+    "checkOut": "2026-06-22T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00499",
+    "employeeId": "emp-017",
+    "date": "2026-06-23",
+    "status": "present",
+    "checkIn": "2026-06-23T08:55:00",
+    "checkOut": "2026-06-23T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00500",
+    "employeeId": "emp-017",
+    "date": "2026-06-24",
+    "status": "present",
+    "checkIn": "2026-06-24T08:55:00",
+    "checkOut": "2026-06-24T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00501",
+    "employeeId": "emp-017",
+    "date": "2026-06-25",
+    "status": "present",
+    "checkIn": "2026-06-25T08:55:00",
+    "checkOut": "2026-06-25T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00502",
+    "employeeId": "emp-017",
+    "date": "2026-06-26",
+    "status": "present",
+    "checkIn": "2026-06-26T08:55:00",
+    "checkOut": "2026-06-26T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00503",
+    "employeeId": "emp-017",
+    "date": "2026-06-27",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00504",
+    "employeeId": "emp-017",
+    "date": "2026-06-28",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00505",
+    "employeeId": "emp-017",
+    "date": "2026-06-29",
+    "status": "half-day",
+    "checkIn": "2026-06-29T09:00:00",
+    "checkOut": "2026-06-29T13:00:00",
+    "hoursWorked": 4
+  },
+  {
+    "id": "att-00506",
+    "employeeId": "emp-017",
+    "date": "2026-06-30",
+    "status": "present",
+    "checkIn": "2026-06-30T08:55:00",
+    "checkOut": "2026-06-30T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00507",
+    "employeeId": "emp-017",
+    "date": "2026-07-01",
+    "status": "present",
+    "checkIn": "2026-07-01T08:55:00",
+    "checkOut": "2026-07-01T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00508",
+    "employeeId": "emp-017",
+    "date": "2026-07-02",
+    "status": "late",
+    "checkIn": "2026-07-02T09:36:00",
+    "checkOut": "2026-07-02T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00509",
+    "employeeId": "emp-017",
+    "date": "2026-07-03",
+    "status": "present",
+    "checkIn": "2026-07-03T08:55:00",
+    "checkOut": "2026-07-03T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00510",
+    "employeeId": "emp-017",
+    "date": "2026-07-04",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00511",
+    "employeeId": "emp-018",
+    "date": "2026-06-05",
+    "status": "present",
+    "checkIn": "2026-06-05T08:55:00",
+    "checkOut": "2026-06-05T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00512",
+    "employeeId": "emp-018",
+    "date": "2026-06-06",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00513",
+    "employeeId": "emp-018",
+    "date": "2026-06-07",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00514",
+    "employeeId": "emp-018",
+    "date": "2026-06-08",
+    "status": "present",
+    "checkIn": "2026-06-08T08:55:00",
+    "checkOut": "2026-06-08T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00515",
+    "employeeId": "emp-018",
+    "date": "2026-06-09",
+    "status": "half-day",
+    "checkIn": "2026-06-09T09:00:00",
+    "checkOut": "2026-06-09T13:00:00",
+    "hoursWorked": 4
+  },
+  {
+    "id": "att-00516",
+    "employeeId": "emp-018",
+    "date": "2026-06-10",
+    "status": "present",
+    "checkIn": "2026-06-10T08:55:00",
+    "checkOut": "2026-06-10T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00517",
+    "employeeId": "emp-018",
+    "date": "2026-06-11",
+    "status": "present",
+    "checkIn": "2026-06-11T08:55:00",
+    "checkOut": "2026-06-11T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00518",
+    "employeeId": "emp-018",
+    "date": "2026-06-12",
+    "status": "late",
+    "checkIn": "2026-06-12T09:36:00",
+    "checkOut": "2026-06-12T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00519",
+    "employeeId": "emp-018",
+    "date": "2026-06-13",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00520",
+    "employeeId": "emp-018",
+    "date": "2026-06-14",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00521",
+    "employeeId": "emp-018",
+    "date": "2026-06-15",
+    "status": "late",
+    "checkIn": "2026-06-15T09:33:00",
+    "checkOut": "2026-06-15T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00522",
+    "employeeId": "emp-018",
+    "date": "2026-06-16",
+    "status": "holiday",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00523",
+    "employeeId": "emp-018",
+    "date": "2026-06-17",
+    "status": "present",
+    "checkIn": "2026-06-17T08:55:00",
+    "checkOut": "2026-06-17T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00524",
+    "employeeId": "emp-018",
+    "date": "2026-06-18",
+    "status": "absent",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00525",
+    "employeeId": "emp-018",
+    "date": "2026-06-19",
+    "status": "present",
+    "checkIn": "2026-06-19T08:55:00",
+    "checkOut": "2026-06-19T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00526",
+    "employeeId": "emp-018",
+    "date": "2026-06-20",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00527",
+    "employeeId": "emp-018",
+    "date": "2026-06-21",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00528",
+    "employeeId": "emp-018",
+    "date": "2026-06-22",
+    "status": "present",
+    "checkIn": "2026-06-22T08:55:00",
+    "checkOut": "2026-06-22T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00529",
+    "employeeId": "emp-018",
+    "date": "2026-06-23",
+    "status": "present",
+    "checkIn": "2026-06-23T08:55:00",
+    "checkOut": "2026-06-23T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00530",
+    "employeeId": "emp-018",
+    "date": "2026-06-24",
+    "status": "present",
+    "checkIn": "2026-06-24T08:55:00",
+    "checkOut": "2026-06-24T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00531",
+    "employeeId": "emp-018",
+    "date": "2026-06-25",
+    "status": "present",
+    "checkIn": "2026-06-25T08:55:00",
+    "checkOut": "2026-06-25T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00532",
+    "employeeId": "emp-018",
+    "date": "2026-06-26",
+    "status": "present",
+    "checkIn": "2026-06-26T08:55:00",
+    "checkOut": "2026-06-26T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00533",
+    "employeeId": "emp-018",
+    "date": "2026-06-27",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00534",
+    "employeeId": "emp-018",
+    "date": "2026-06-28",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00535",
+    "employeeId": "emp-018",
+    "date": "2026-06-29",
+    "status": "half-day",
+    "checkIn": "2026-06-29T09:00:00",
+    "checkOut": "2026-06-29T13:00:00",
+    "hoursWorked": 4
+  },
+  {
+    "id": "att-00536",
+    "employeeId": "emp-018",
+    "date": "2026-06-30",
+    "status": "present",
+    "checkIn": "2026-06-30T08:55:00",
+    "checkOut": "2026-06-30T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00537",
+    "employeeId": "emp-018",
+    "date": "2026-07-01",
+    "status": "present",
+    "checkIn": "2026-07-01T08:55:00",
+    "checkOut": "2026-07-01T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00538",
+    "employeeId": "emp-018",
+    "date": "2026-07-02",
+    "status": "late",
+    "checkIn": "2026-07-02T09:36:00",
+    "checkOut": "2026-07-02T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00539",
+    "employeeId": "emp-018",
+    "date": "2026-07-03",
+    "status": "present",
+    "checkIn": "2026-07-03T08:55:00",
+    "checkOut": "2026-07-03T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00540",
+    "employeeId": "emp-018",
+    "date": "2026-07-04",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00541",
+    "employeeId": "emp-019",
+    "date": "2026-06-05",
+    "status": "present",
+    "checkIn": "2026-06-05T08:55:00",
+    "checkOut": "2026-06-05T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00542",
+    "employeeId": "emp-019",
+    "date": "2026-06-06",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00543",
+    "employeeId": "emp-019",
+    "date": "2026-06-07",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00544",
+    "employeeId": "emp-019",
+    "date": "2026-06-08",
+    "status": "present",
+    "checkIn": "2026-06-08T08:55:00",
+    "checkOut": "2026-06-08T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00545",
+    "employeeId": "emp-019",
+    "date": "2026-06-09",
+    "status": "half-day",
+    "checkIn": "2026-06-09T09:00:00",
+    "checkOut": "2026-06-09T13:00:00",
+    "hoursWorked": 4
+  },
+  {
+    "id": "att-00546",
+    "employeeId": "emp-019",
+    "date": "2026-06-10",
+    "status": "present",
+    "checkIn": "2026-06-10T08:55:00",
+    "checkOut": "2026-06-10T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00547",
+    "employeeId": "emp-019",
+    "date": "2026-06-11",
+    "status": "present",
+    "checkIn": "2026-06-11T08:55:00",
+    "checkOut": "2026-06-11T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00548",
+    "employeeId": "emp-019",
+    "date": "2026-06-12",
+    "status": "late",
+    "checkIn": "2026-06-12T09:36:00",
+    "checkOut": "2026-06-12T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00549",
+    "employeeId": "emp-019",
+    "date": "2026-06-13",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00550",
+    "employeeId": "emp-019",
+    "date": "2026-06-14",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00551",
+    "employeeId": "emp-019",
+    "date": "2026-06-15",
+    "status": "late",
+    "checkIn": "2026-06-15T09:33:00",
+    "checkOut": "2026-06-15T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00552",
+    "employeeId": "emp-019",
+    "date": "2026-06-16",
+    "status": "holiday",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00553",
+    "employeeId": "emp-019",
+    "date": "2026-06-17",
+    "status": "present",
+    "checkIn": "2026-06-17T08:55:00",
+    "checkOut": "2026-06-17T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00554",
+    "employeeId": "emp-019",
+    "date": "2026-06-18",
+    "status": "absent",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00555",
+    "employeeId": "emp-019",
+    "date": "2026-06-19",
+    "status": "present",
+    "checkIn": "2026-06-19T08:55:00",
+    "checkOut": "2026-06-19T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00556",
+    "employeeId": "emp-019",
+    "date": "2026-06-20",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00557",
+    "employeeId": "emp-019",
+    "date": "2026-06-21",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00558",
+    "employeeId": "emp-019",
+    "date": "2026-06-22",
+    "status": "present",
+    "checkIn": "2026-06-22T08:55:00",
+    "checkOut": "2026-06-22T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00559",
+    "employeeId": "emp-019",
+    "date": "2026-06-23",
+    "status": "present",
+    "checkIn": "2026-06-23T08:55:00",
+    "checkOut": "2026-06-23T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00560",
+    "employeeId": "emp-019",
+    "date": "2026-06-24",
+    "status": "present",
+    "checkIn": "2026-06-24T08:55:00",
+    "checkOut": "2026-06-24T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00561",
+    "employeeId": "emp-019",
+    "date": "2026-06-25",
+    "status": "present",
+    "checkIn": "2026-06-25T08:55:00",
+    "checkOut": "2026-06-25T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00562",
+    "employeeId": "emp-019",
+    "date": "2026-06-26",
+    "status": "present",
+    "checkIn": "2026-06-26T08:55:00",
+    "checkOut": "2026-06-26T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00563",
+    "employeeId": "emp-019",
+    "date": "2026-06-27",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00564",
+    "employeeId": "emp-019",
+    "date": "2026-06-28",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00565",
+    "employeeId": "emp-019",
+    "date": "2026-06-29",
+    "status": "half-day",
+    "checkIn": "2026-06-29T09:00:00",
+    "checkOut": "2026-06-29T13:00:00",
+    "hoursWorked": 4
+  },
+  {
+    "id": "att-00566",
+    "employeeId": "emp-019",
+    "date": "2026-06-30",
+    "status": "present",
+    "checkIn": "2026-06-30T08:55:00",
+    "checkOut": "2026-06-30T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00567",
+    "employeeId": "emp-019",
+    "date": "2026-07-01",
+    "status": "present",
+    "checkIn": "2026-07-01T08:55:00",
+    "checkOut": "2026-07-01T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00568",
+    "employeeId": "emp-019",
+    "date": "2026-07-02",
+    "status": "late",
+    "checkIn": "2026-07-02T09:36:00",
+    "checkOut": "2026-07-02T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00569",
+    "employeeId": "emp-019",
+    "date": "2026-07-03",
+    "status": "present",
+    "checkIn": "2026-07-03T08:55:00",
+    "checkOut": "2026-07-03T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00570",
+    "employeeId": "emp-019",
+    "date": "2026-07-04",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00571",
+    "employeeId": "emp-020",
+    "date": "2026-06-05",
+    "status": "present",
+    "checkIn": "2026-06-05T08:55:00",
+    "checkOut": "2026-06-05T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00572",
+    "employeeId": "emp-020",
+    "date": "2026-06-06",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00573",
+    "employeeId": "emp-020",
+    "date": "2026-06-07",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00574",
+    "employeeId": "emp-020",
+    "date": "2026-06-08",
+    "status": "present",
+    "checkIn": "2026-06-08T08:55:00",
+    "checkOut": "2026-06-08T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00575",
+    "employeeId": "emp-020",
+    "date": "2026-06-09",
+    "status": "half-day",
+    "checkIn": "2026-06-09T09:00:00",
+    "checkOut": "2026-06-09T13:00:00",
+    "hoursWorked": 4
+  },
+  {
+    "id": "att-00576",
+    "employeeId": "emp-020",
+    "date": "2026-06-10",
+    "status": "present",
+    "checkIn": "2026-06-10T08:55:00",
+    "checkOut": "2026-06-10T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00577",
+    "employeeId": "emp-020",
+    "date": "2026-06-11",
+    "status": "present",
+    "checkIn": "2026-06-11T08:55:00",
+    "checkOut": "2026-06-11T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00578",
+    "employeeId": "emp-020",
+    "date": "2026-06-12",
+    "status": "late",
+    "checkIn": "2026-06-12T09:36:00",
+    "checkOut": "2026-06-12T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00579",
+    "employeeId": "emp-020",
+    "date": "2026-06-13",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00580",
+    "employeeId": "emp-020",
+    "date": "2026-06-14",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00581",
+    "employeeId": "emp-020",
+    "date": "2026-06-15",
+    "status": "late",
+    "checkIn": "2026-06-15T09:33:00",
+    "checkOut": "2026-06-15T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00582",
+    "employeeId": "emp-020",
+    "date": "2026-06-16",
+    "status": "holiday",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00583",
+    "employeeId": "emp-020",
+    "date": "2026-06-17",
+    "status": "present",
+    "checkIn": "2026-06-17T08:55:00",
+    "checkOut": "2026-06-17T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00584",
+    "employeeId": "emp-020",
+    "date": "2026-06-18",
+    "status": "absent",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00585",
+    "employeeId": "emp-020",
+    "date": "2026-06-19",
+    "status": "present",
+    "checkIn": "2026-06-19T08:55:00",
+    "checkOut": "2026-06-19T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00586",
+    "employeeId": "emp-020",
+    "date": "2026-06-20",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00587",
+    "employeeId": "emp-020",
+    "date": "2026-06-21",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00588",
+    "employeeId": "emp-020",
+    "date": "2026-06-22",
+    "status": "present",
+    "checkIn": "2026-06-22T08:55:00",
+    "checkOut": "2026-06-22T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00589",
+    "employeeId": "emp-020",
+    "date": "2026-06-23",
+    "status": "present",
+    "checkIn": "2026-06-23T08:55:00",
+    "checkOut": "2026-06-23T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00590",
+    "employeeId": "emp-020",
+    "date": "2026-06-24",
+    "status": "present",
+    "checkIn": "2026-06-24T08:55:00",
+    "checkOut": "2026-06-24T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00591",
+    "employeeId": "emp-020",
+    "date": "2026-06-25",
+    "status": "present",
+    "checkIn": "2026-06-25T08:55:00",
+    "checkOut": "2026-06-25T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00592",
+    "employeeId": "emp-020",
+    "date": "2026-06-26",
+    "status": "present",
+    "checkIn": "2026-06-26T08:55:00",
+    "checkOut": "2026-06-26T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00593",
+    "employeeId": "emp-020",
+    "date": "2026-06-27",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00594",
+    "employeeId": "emp-020",
+    "date": "2026-06-28",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00595",
+    "employeeId": "emp-020",
+    "date": "2026-06-29",
+    "status": "half-day",
+    "checkIn": "2026-06-29T09:00:00",
+    "checkOut": "2026-06-29T13:00:00",
+    "hoursWorked": 4
+  },
+  {
+    "id": "att-00596",
+    "employeeId": "emp-020",
+    "date": "2026-06-30",
+    "status": "present",
+    "checkIn": "2026-06-30T08:55:00",
+    "checkOut": "2026-06-30T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00597",
+    "employeeId": "emp-020",
+    "date": "2026-07-01",
+    "status": "present",
+    "checkIn": "2026-07-01T08:55:00",
+    "checkOut": "2026-07-01T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00598",
+    "employeeId": "emp-020",
+    "date": "2026-07-02",
+    "status": "late",
+    "checkIn": "2026-07-02T09:36:00",
+    "checkOut": "2026-07-02T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00599",
+    "employeeId": "emp-020",
+    "date": "2026-07-03",
+    "status": "present",
+    "checkIn": "2026-07-03T08:55:00",
+    "checkOut": "2026-07-03T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00600",
+    "employeeId": "emp-020",
+    "date": "2026-07-04",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00601",
+    "employeeId": "emp-021",
+    "date": "2026-06-05",
+    "status": "present",
+    "checkIn": "2026-06-05T08:55:00",
+    "checkOut": "2026-06-05T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00602",
+    "employeeId": "emp-021",
+    "date": "2026-06-06",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00603",
+    "employeeId": "emp-021",
+    "date": "2026-06-07",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00604",
+    "employeeId": "emp-021",
+    "date": "2026-06-08",
+    "status": "present",
+    "checkIn": "2026-06-08T08:55:00",
+    "checkOut": "2026-06-08T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00605",
+    "employeeId": "emp-021",
+    "date": "2026-06-09",
+    "status": "half-day",
+    "checkIn": "2026-06-09T09:00:00",
+    "checkOut": "2026-06-09T13:00:00",
+    "hoursWorked": 4
+  },
+  {
+    "id": "att-00606",
+    "employeeId": "emp-021",
+    "date": "2026-06-10",
+    "status": "present",
+    "checkIn": "2026-06-10T08:55:00",
+    "checkOut": "2026-06-10T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00607",
+    "employeeId": "emp-021",
+    "date": "2026-06-11",
+    "status": "present",
+    "checkIn": "2026-06-11T08:55:00",
+    "checkOut": "2026-06-11T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00608",
+    "employeeId": "emp-021",
+    "date": "2026-06-12",
+    "status": "late",
+    "checkIn": "2026-06-12T09:36:00",
+    "checkOut": "2026-06-12T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00609",
+    "employeeId": "emp-021",
+    "date": "2026-06-13",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00610",
+    "employeeId": "emp-021",
+    "date": "2026-06-14",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00611",
+    "employeeId": "emp-021",
+    "date": "2026-06-15",
+    "status": "late",
+    "checkIn": "2026-06-15T09:33:00",
+    "checkOut": "2026-06-15T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00612",
+    "employeeId": "emp-021",
+    "date": "2026-06-16",
+    "status": "holiday",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00613",
+    "employeeId": "emp-021",
+    "date": "2026-06-17",
+    "status": "present",
+    "checkIn": "2026-06-17T08:55:00",
+    "checkOut": "2026-06-17T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00614",
+    "employeeId": "emp-021",
+    "date": "2026-06-18",
+    "status": "absent",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00615",
+    "employeeId": "emp-021",
+    "date": "2026-06-19",
+    "status": "present",
+    "checkIn": "2026-06-19T08:55:00",
+    "checkOut": "2026-06-19T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00616",
+    "employeeId": "emp-021",
+    "date": "2026-06-20",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00617",
+    "employeeId": "emp-021",
+    "date": "2026-06-21",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00618",
+    "employeeId": "emp-021",
+    "date": "2026-06-22",
+    "status": "present",
+    "checkIn": "2026-06-22T08:55:00",
+    "checkOut": "2026-06-22T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00619",
+    "employeeId": "emp-021",
+    "date": "2026-06-23",
+    "status": "present",
+    "checkIn": "2026-06-23T08:55:00",
+    "checkOut": "2026-06-23T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00620",
+    "employeeId": "emp-021",
+    "date": "2026-06-24",
+    "status": "present",
+    "checkIn": "2026-06-24T08:55:00",
+    "checkOut": "2026-06-24T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00621",
+    "employeeId": "emp-021",
+    "date": "2026-06-25",
+    "status": "present",
+    "checkIn": "2026-06-25T08:55:00",
+    "checkOut": "2026-06-25T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00622",
+    "employeeId": "emp-021",
+    "date": "2026-06-26",
+    "status": "present",
+    "checkIn": "2026-06-26T08:55:00",
+    "checkOut": "2026-06-26T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00623",
+    "employeeId": "emp-021",
+    "date": "2026-06-27",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00624",
+    "employeeId": "emp-021",
+    "date": "2026-06-28",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00625",
+    "employeeId": "emp-021",
+    "date": "2026-06-29",
+    "status": "half-day",
+    "checkIn": "2026-06-29T09:00:00",
+    "checkOut": "2026-06-29T13:00:00",
+    "hoursWorked": 4
+  },
+  {
+    "id": "att-00626",
+    "employeeId": "emp-021",
+    "date": "2026-06-30",
+    "status": "present",
+    "checkIn": "2026-06-30T08:55:00",
+    "checkOut": "2026-06-30T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00627",
+    "employeeId": "emp-021",
+    "date": "2026-07-01",
+    "status": "present",
+    "checkIn": "2026-07-01T08:55:00",
+    "checkOut": "2026-07-01T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00628",
+    "employeeId": "emp-021",
+    "date": "2026-07-02",
+    "status": "late",
+    "checkIn": "2026-07-02T09:36:00",
+    "checkOut": "2026-07-02T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00629",
+    "employeeId": "emp-021",
+    "date": "2026-07-03",
+    "status": "present",
+    "checkIn": "2026-07-03T08:55:00",
+    "checkOut": "2026-07-03T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00630",
+    "employeeId": "emp-021",
+    "date": "2026-07-04",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00631",
+    "employeeId": "emp-022",
+    "date": "2026-06-05",
+    "status": "present",
+    "checkIn": "2026-06-05T08:55:00",
+    "checkOut": "2026-06-05T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00632",
+    "employeeId": "emp-022",
+    "date": "2026-06-06",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00633",
+    "employeeId": "emp-022",
+    "date": "2026-06-07",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00634",
+    "employeeId": "emp-022",
+    "date": "2026-06-08",
+    "status": "present",
+    "checkIn": "2026-06-08T08:55:00",
+    "checkOut": "2026-06-08T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00635",
+    "employeeId": "emp-022",
+    "date": "2026-06-09",
+    "status": "half-day",
+    "checkIn": "2026-06-09T09:00:00",
+    "checkOut": "2026-06-09T13:00:00",
+    "hoursWorked": 4
+  },
+  {
+    "id": "att-00636",
+    "employeeId": "emp-022",
+    "date": "2026-06-10",
+    "status": "present",
+    "checkIn": "2026-06-10T08:55:00",
+    "checkOut": "2026-06-10T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00637",
+    "employeeId": "emp-022",
+    "date": "2026-06-11",
+    "status": "present",
+    "checkIn": "2026-06-11T08:55:00",
+    "checkOut": "2026-06-11T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00638",
+    "employeeId": "emp-022",
+    "date": "2026-06-12",
+    "status": "late",
+    "checkIn": "2026-06-12T09:36:00",
+    "checkOut": "2026-06-12T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00639",
+    "employeeId": "emp-022",
+    "date": "2026-06-13",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00640",
+    "employeeId": "emp-022",
+    "date": "2026-06-14",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00641",
+    "employeeId": "emp-022",
+    "date": "2026-06-15",
+    "status": "late",
+    "checkIn": "2026-06-15T09:33:00",
+    "checkOut": "2026-06-15T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00642",
+    "employeeId": "emp-022",
+    "date": "2026-06-16",
+    "status": "holiday",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00643",
+    "employeeId": "emp-022",
+    "date": "2026-06-17",
+    "status": "present",
+    "checkIn": "2026-06-17T08:55:00",
+    "checkOut": "2026-06-17T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00644",
+    "employeeId": "emp-022",
+    "date": "2026-06-18",
+    "status": "absent",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00645",
+    "employeeId": "emp-022",
+    "date": "2026-06-19",
+    "status": "present",
+    "checkIn": "2026-06-19T08:55:00",
+    "checkOut": "2026-06-19T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00646",
+    "employeeId": "emp-022",
+    "date": "2026-06-20",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00647",
+    "employeeId": "emp-022",
+    "date": "2026-06-21",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00648",
+    "employeeId": "emp-022",
+    "date": "2026-06-22",
+    "status": "present",
+    "checkIn": "2026-06-22T08:55:00",
+    "checkOut": "2026-06-22T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00649",
+    "employeeId": "emp-022",
+    "date": "2026-06-23",
+    "status": "present",
+    "checkIn": "2026-06-23T08:55:00",
+    "checkOut": "2026-06-23T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00650",
+    "employeeId": "emp-022",
+    "date": "2026-06-24",
+    "status": "present",
+    "checkIn": "2026-06-24T08:55:00",
+    "checkOut": "2026-06-24T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00651",
+    "employeeId": "emp-022",
+    "date": "2026-06-25",
+    "status": "present",
+    "checkIn": "2026-06-25T08:55:00",
+    "checkOut": "2026-06-25T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00652",
+    "employeeId": "emp-022",
+    "date": "2026-06-26",
+    "status": "present",
+    "checkIn": "2026-06-26T08:55:00",
+    "checkOut": "2026-06-26T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00653",
+    "employeeId": "emp-022",
+    "date": "2026-06-27",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00654",
+    "employeeId": "emp-022",
+    "date": "2026-06-28",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00655",
+    "employeeId": "emp-022",
+    "date": "2026-06-29",
+    "status": "half-day",
+    "checkIn": "2026-06-29T09:00:00",
+    "checkOut": "2026-06-29T13:00:00",
+    "hoursWorked": 4
+  },
+  {
+    "id": "att-00656",
+    "employeeId": "emp-022",
+    "date": "2026-06-30",
+    "status": "present",
+    "checkIn": "2026-06-30T08:55:00",
+    "checkOut": "2026-06-30T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00657",
+    "employeeId": "emp-022",
+    "date": "2026-07-01",
+    "status": "present",
+    "checkIn": "2026-07-01T08:55:00",
+    "checkOut": "2026-07-01T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00658",
+    "employeeId": "emp-022",
+    "date": "2026-07-02",
+    "status": "late",
+    "checkIn": "2026-07-02T09:36:00",
+    "checkOut": "2026-07-02T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00659",
+    "employeeId": "emp-022",
+    "date": "2026-07-03",
+    "status": "present",
+    "checkIn": "2026-07-03T08:55:00",
+    "checkOut": "2026-07-03T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00660",
+    "employeeId": "emp-022",
+    "date": "2026-07-04",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00661",
+    "employeeId": "emp-023",
+    "date": "2026-06-05",
+    "status": "present",
+    "checkIn": "2026-06-05T08:55:00",
+    "checkOut": "2026-06-05T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00662",
+    "employeeId": "emp-023",
+    "date": "2026-06-06",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00663",
+    "employeeId": "emp-023",
+    "date": "2026-06-07",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00664",
+    "employeeId": "emp-023",
+    "date": "2026-06-08",
+    "status": "present",
+    "checkIn": "2026-06-08T08:55:00",
+    "checkOut": "2026-06-08T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00665",
+    "employeeId": "emp-023",
+    "date": "2026-06-09",
+    "status": "half-day",
+    "checkIn": "2026-06-09T09:00:00",
+    "checkOut": "2026-06-09T13:00:00",
+    "hoursWorked": 4
+  },
+  {
+    "id": "att-00666",
+    "employeeId": "emp-023",
+    "date": "2026-06-10",
+    "status": "present",
+    "checkIn": "2026-06-10T08:55:00",
+    "checkOut": "2026-06-10T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00667",
+    "employeeId": "emp-023",
+    "date": "2026-06-11",
+    "status": "present",
+    "checkIn": "2026-06-11T08:55:00",
+    "checkOut": "2026-06-11T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00668",
+    "employeeId": "emp-023",
+    "date": "2026-06-12",
+    "status": "late",
+    "checkIn": "2026-06-12T09:36:00",
+    "checkOut": "2026-06-12T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00669",
+    "employeeId": "emp-023",
+    "date": "2026-06-13",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00670",
+    "employeeId": "emp-023",
+    "date": "2026-06-14",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00671",
+    "employeeId": "emp-023",
+    "date": "2026-06-15",
+    "status": "late",
+    "checkIn": "2026-06-15T09:33:00",
+    "checkOut": "2026-06-15T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00672",
+    "employeeId": "emp-023",
+    "date": "2026-06-16",
+    "status": "holiday",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00673",
+    "employeeId": "emp-023",
+    "date": "2026-06-17",
+    "status": "present",
+    "checkIn": "2026-06-17T08:55:00",
+    "checkOut": "2026-06-17T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00674",
+    "employeeId": "emp-023",
+    "date": "2026-06-18",
+    "status": "absent",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00675",
+    "employeeId": "emp-023",
+    "date": "2026-06-19",
+    "status": "present",
+    "checkIn": "2026-06-19T08:55:00",
+    "checkOut": "2026-06-19T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00676",
+    "employeeId": "emp-023",
+    "date": "2026-06-20",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00677",
+    "employeeId": "emp-023",
+    "date": "2026-06-21",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00678",
+    "employeeId": "emp-023",
+    "date": "2026-06-22",
+    "status": "present",
+    "checkIn": "2026-06-22T08:55:00",
+    "checkOut": "2026-06-22T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00679",
+    "employeeId": "emp-023",
+    "date": "2026-06-23",
+    "status": "present",
+    "checkIn": "2026-06-23T08:55:00",
+    "checkOut": "2026-06-23T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00680",
+    "employeeId": "emp-023",
+    "date": "2026-06-24",
+    "status": "present",
+    "checkIn": "2026-06-24T08:55:00",
+    "checkOut": "2026-06-24T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00681",
+    "employeeId": "emp-023",
+    "date": "2026-06-25",
+    "status": "present",
+    "checkIn": "2026-06-25T08:55:00",
+    "checkOut": "2026-06-25T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00682",
+    "employeeId": "emp-023",
+    "date": "2026-06-26",
+    "status": "present",
+    "checkIn": "2026-06-26T08:55:00",
+    "checkOut": "2026-06-26T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00683",
+    "employeeId": "emp-023",
+    "date": "2026-06-27",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00684",
+    "employeeId": "emp-023",
+    "date": "2026-06-28",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00685",
+    "employeeId": "emp-023",
+    "date": "2026-06-29",
+    "status": "half-day",
+    "checkIn": "2026-06-29T09:00:00",
+    "checkOut": "2026-06-29T13:00:00",
+    "hoursWorked": 4
+  },
+  {
+    "id": "att-00686",
+    "employeeId": "emp-023",
+    "date": "2026-06-30",
+    "status": "present",
+    "checkIn": "2026-06-30T08:55:00",
+    "checkOut": "2026-06-30T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00687",
+    "employeeId": "emp-023",
+    "date": "2026-07-01",
+    "status": "present",
+    "checkIn": "2026-07-01T08:55:00",
+    "checkOut": "2026-07-01T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00688",
+    "employeeId": "emp-023",
+    "date": "2026-07-02",
+    "status": "late",
+    "checkIn": "2026-07-02T09:36:00",
+    "checkOut": "2026-07-02T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00689",
+    "employeeId": "emp-023",
+    "date": "2026-07-03",
+    "status": "present",
+    "checkIn": "2026-07-03T08:55:00",
+    "checkOut": "2026-07-03T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00690",
+    "employeeId": "emp-023",
+    "date": "2026-07-04",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00691",
+    "employeeId": "emp-024",
+    "date": "2026-06-05",
+    "status": "present",
+    "checkIn": "2026-06-05T08:55:00",
+    "checkOut": "2026-06-05T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00692",
+    "employeeId": "emp-024",
+    "date": "2026-06-06",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00693",
+    "employeeId": "emp-024",
+    "date": "2026-06-07",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00694",
+    "employeeId": "emp-024",
+    "date": "2026-06-08",
+    "status": "present",
+    "checkIn": "2026-06-08T08:55:00",
+    "checkOut": "2026-06-08T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00695",
+    "employeeId": "emp-024",
+    "date": "2026-06-09",
+    "status": "half-day",
+    "checkIn": "2026-06-09T09:00:00",
+    "checkOut": "2026-06-09T13:00:00",
+    "hoursWorked": 4
+  },
+  {
+    "id": "att-00696",
+    "employeeId": "emp-024",
+    "date": "2026-06-10",
+    "status": "present",
+    "checkIn": "2026-06-10T08:55:00",
+    "checkOut": "2026-06-10T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00697",
+    "employeeId": "emp-024",
+    "date": "2026-06-11",
+    "status": "present",
+    "checkIn": "2026-06-11T08:55:00",
+    "checkOut": "2026-06-11T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00698",
+    "employeeId": "emp-024",
+    "date": "2026-06-12",
+    "status": "late",
+    "checkIn": "2026-06-12T09:36:00",
+    "checkOut": "2026-06-12T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00699",
+    "employeeId": "emp-024",
+    "date": "2026-06-13",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00700",
+    "employeeId": "emp-024",
+    "date": "2026-06-14",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00701",
+    "employeeId": "emp-024",
+    "date": "2026-06-15",
+    "status": "late",
+    "checkIn": "2026-06-15T09:33:00",
+    "checkOut": "2026-06-15T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00702",
+    "employeeId": "emp-024",
+    "date": "2026-06-16",
+    "status": "holiday",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00703",
+    "employeeId": "emp-024",
+    "date": "2026-06-17",
+    "status": "present",
+    "checkIn": "2026-06-17T08:55:00",
+    "checkOut": "2026-06-17T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00704",
+    "employeeId": "emp-024",
+    "date": "2026-06-18",
+    "status": "absent",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00705",
+    "employeeId": "emp-024",
+    "date": "2026-06-19",
+    "status": "present",
+    "checkIn": "2026-06-19T08:55:00",
+    "checkOut": "2026-06-19T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00706",
+    "employeeId": "emp-024",
+    "date": "2026-06-20",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00707",
+    "employeeId": "emp-024",
+    "date": "2026-06-21",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00708",
+    "employeeId": "emp-024",
+    "date": "2026-06-22",
+    "status": "present",
+    "checkIn": "2026-06-22T08:55:00",
+    "checkOut": "2026-06-22T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00709",
+    "employeeId": "emp-024",
+    "date": "2026-06-23",
+    "status": "present",
+    "checkIn": "2026-06-23T08:55:00",
+    "checkOut": "2026-06-23T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00710",
+    "employeeId": "emp-024",
+    "date": "2026-06-24",
+    "status": "present",
+    "checkIn": "2026-06-24T08:55:00",
+    "checkOut": "2026-06-24T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00711",
+    "employeeId": "emp-024",
+    "date": "2026-06-25",
+    "status": "present",
+    "checkIn": "2026-06-25T08:55:00",
+    "checkOut": "2026-06-25T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00712",
+    "employeeId": "emp-024",
+    "date": "2026-06-26",
+    "status": "present",
+    "checkIn": "2026-06-26T08:55:00",
+    "checkOut": "2026-06-26T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00713",
+    "employeeId": "emp-024",
+    "date": "2026-06-27",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00714",
+    "employeeId": "emp-024",
+    "date": "2026-06-28",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00715",
+    "employeeId": "emp-024",
+    "date": "2026-06-29",
+    "status": "half-day",
+    "checkIn": "2026-06-29T09:00:00",
+    "checkOut": "2026-06-29T13:00:00",
+    "hoursWorked": 4
+  },
+  {
+    "id": "att-00716",
+    "employeeId": "emp-024",
+    "date": "2026-06-30",
+    "status": "present",
+    "checkIn": "2026-06-30T08:55:00",
+    "checkOut": "2026-06-30T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00717",
+    "employeeId": "emp-024",
+    "date": "2026-07-01",
+    "status": "present",
+    "checkIn": "2026-07-01T08:55:00",
+    "checkOut": "2026-07-01T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00718",
+    "employeeId": "emp-024",
+    "date": "2026-07-02",
+    "status": "late",
+    "checkIn": "2026-07-02T09:36:00",
+    "checkOut": "2026-07-02T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00719",
+    "employeeId": "emp-024",
+    "date": "2026-07-03",
+    "status": "present",
+    "checkIn": "2026-07-03T08:55:00",
+    "checkOut": "2026-07-03T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00720",
+    "employeeId": "emp-024",
+    "date": "2026-07-04",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00721",
+    "employeeId": "emp-025",
+    "date": "2026-06-05",
+    "status": "present",
+    "checkIn": "2026-06-05T08:55:00",
+    "checkOut": "2026-06-05T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00722",
+    "employeeId": "emp-025",
+    "date": "2026-06-06",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00723",
+    "employeeId": "emp-025",
+    "date": "2026-06-07",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00724",
+    "employeeId": "emp-025",
+    "date": "2026-06-08",
+    "status": "present",
+    "checkIn": "2026-06-08T08:55:00",
+    "checkOut": "2026-06-08T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00725",
+    "employeeId": "emp-025",
+    "date": "2026-06-09",
+    "status": "half-day",
+    "checkIn": "2026-06-09T09:00:00",
+    "checkOut": "2026-06-09T13:00:00",
+    "hoursWorked": 4
+  },
+  {
+    "id": "att-00726",
+    "employeeId": "emp-025",
+    "date": "2026-06-10",
+    "status": "present",
+    "checkIn": "2026-06-10T08:55:00",
+    "checkOut": "2026-06-10T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00727",
+    "employeeId": "emp-025",
+    "date": "2026-06-11",
+    "status": "present",
+    "checkIn": "2026-06-11T08:55:00",
+    "checkOut": "2026-06-11T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00728",
+    "employeeId": "emp-025",
+    "date": "2026-06-12",
+    "status": "late",
+    "checkIn": "2026-06-12T09:36:00",
+    "checkOut": "2026-06-12T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00729",
+    "employeeId": "emp-025",
+    "date": "2026-06-13",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00730",
+    "employeeId": "emp-025",
+    "date": "2026-06-14",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00731",
+    "employeeId": "emp-025",
+    "date": "2026-06-15",
+    "status": "late",
+    "checkIn": "2026-06-15T09:33:00",
+    "checkOut": "2026-06-15T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00732",
+    "employeeId": "emp-025",
+    "date": "2026-06-16",
+    "status": "holiday",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00733",
+    "employeeId": "emp-025",
+    "date": "2026-06-17",
+    "status": "present",
+    "checkIn": "2026-06-17T08:55:00",
+    "checkOut": "2026-06-17T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00734",
+    "employeeId": "emp-025",
+    "date": "2026-06-18",
+    "status": "absent",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00735",
+    "employeeId": "emp-025",
+    "date": "2026-06-19",
+    "status": "present",
+    "checkIn": "2026-06-19T08:55:00",
+    "checkOut": "2026-06-19T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00736",
+    "employeeId": "emp-025",
+    "date": "2026-06-20",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00737",
+    "employeeId": "emp-025",
+    "date": "2026-06-21",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00738",
+    "employeeId": "emp-025",
+    "date": "2026-06-22",
+    "status": "present",
+    "checkIn": "2026-06-22T08:55:00",
+    "checkOut": "2026-06-22T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00739",
+    "employeeId": "emp-025",
+    "date": "2026-06-23",
+    "status": "present",
+    "checkIn": "2026-06-23T08:55:00",
+    "checkOut": "2026-06-23T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00740",
+    "employeeId": "emp-025",
+    "date": "2026-06-24",
+    "status": "present",
+    "checkIn": "2026-06-24T08:55:00",
+    "checkOut": "2026-06-24T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00741",
+    "employeeId": "emp-025",
+    "date": "2026-06-25",
+    "status": "present",
+    "checkIn": "2026-06-25T08:55:00",
+    "checkOut": "2026-06-25T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00742",
+    "employeeId": "emp-025",
+    "date": "2026-06-26",
+    "status": "present",
+    "checkIn": "2026-06-26T08:55:00",
+    "checkOut": "2026-06-26T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00743",
+    "employeeId": "emp-025",
+    "date": "2026-06-27",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00744",
+    "employeeId": "emp-025",
+    "date": "2026-06-28",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00745",
+    "employeeId": "emp-025",
+    "date": "2026-06-29",
+    "status": "half-day",
+    "checkIn": "2026-06-29T09:00:00",
+    "checkOut": "2026-06-29T13:00:00",
+    "hoursWorked": 4
+  },
+  {
+    "id": "att-00746",
+    "employeeId": "emp-025",
+    "date": "2026-06-30",
+    "status": "present",
+    "checkIn": "2026-06-30T08:55:00",
+    "checkOut": "2026-06-30T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00747",
+    "employeeId": "emp-025",
+    "date": "2026-07-01",
+    "status": "present",
+    "checkIn": "2026-07-01T08:55:00",
+    "checkOut": "2026-07-01T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00748",
+    "employeeId": "emp-025",
+    "date": "2026-07-02",
+    "status": "late",
+    "checkIn": "2026-07-02T09:36:00",
+    "checkOut": "2026-07-02T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00749",
+    "employeeId": "emp-025",
+    "date": "2026-07-03",
+    "status": "present",
+    "checkIn": "2026-07-03T08:55:00",
+    "checkOut": "2026-07-03T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00750",
+    "employeeId": "emp-025",
+    "date": "2026-07-04",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00751",
+    "employeeId": "emp-026",
+    "date": "2026-06-05",
+    "status": "present",
+    "checkIn": "2026-06-05T08:55:00",
+    "checkOut": "2026-06-05T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00752",
+    "employeeId": "emp-026",
+    "date": "2026-06-06",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00753",
+    "employeeId": "emp-026",
+    "date": "2026-06-07",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00754",
+    "employeeId": "emp-026",
+    "date": "2026-06-08",
+    "status": "present",
+    "checkIn": "2026-06-08T08:55:00",
+    "checkOut": "2026-06-08T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00755",
+    "employeeId": "emp-026",
+    "date": "2026-06-09",
+    "status": "half-day",
+    "checkIn": "2026-06-09T09:00:00",
+    "checkOut": "2026-06-09T13:00:00",
+    "hoursWorked": 4
+  },
+  {
+    "id": "att-00756",
+    "employeeId": "emp-026",
+    "date": "2026-06-10",
+    "status": "present",
+    "checkIn": "2026-06-10T08:55:00",
+    "checkOut": "2026-06-10T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00757",
+    "employeeId": "emp-026",
+    "date": "2026-06-11",
+    "status": "present",
+    "checkIn": "2026-06-11T08:55:00",
+    "checkOut": "2026-06-11T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00758",
+    "employeeId": "emp-026",
+    "date": "2026-06-12",
+    "status": "late",
+    "checkIn": "2026-06-12T09:36:00",
+    "checkOut": "2026-06-12T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00759",
+    "employeeId": "emp-026",
+    "date": "2026-06-13",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00760",
+    "employeeId": "emp-026",
+    "date": "2026-06-14",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00761",
+    "employeeId": "emp-026",
+    "date": "2026-06-15",
+    "status": "late",
+    "checkIn": "2026-06-15T09:33:00",
+    "checkOut": "2026-06-15T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00762",
+    "employeeId": "emp-026",
+    "date": "2026-06-16",
+    "status": "holiday",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00763",
+    "employeeId": "emp-026",
+    "date": "2026-06-17",
+    "status": "present",
+    "checkIn": "2026-06-17T08:55:00",
+    "checkOut": "2026-06-17T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00764",
+    "employeeId": "emp-026",
+    "date": "2026-06-18",
+    "status": "absent",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00765",
+    "employeeId": "emp-026",
+    "date": "2026-06-19",
+    "status": "present",
+    "checkIn": "2026-06-19T08:55:00",
+    "checkOut": "2026-06-19T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00766",
+    "employeeId": "emp-026",
+    "date": "2026-06-20",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00767",
+    "employeeId": "emp-026",
+    "date": "2026-06-21",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00768",
+    "employeeId": "emp-026",
+    "date": "2026-06-22",
+    "status": "present",
+    "checkIn": "2026-06-22T08:55:00",
+    "checkOut": "2026-06-22T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00769",
+    "employeeId": "emp-026",
+    "date": "2026-06-23",
+    "status": "present",
+    "checkIn": "2026-06-23T08:55:00",
+    "checkOut": "2026-06-23T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00770",
+    "employeeId": "emp-026",
+    "date": "2026-06-24",
+    "status": "present",
+    "checkIn": "2026-06-24T08:55:00",
+    "checkOut": "2026-06-24T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00771",
+    "employeeId": "emp-026",
+    "date": "2026-06-25",
+    "status": "present",
+    "checkIn": "2026-06-25T08:55:00",
+    "checkOut": "2026-06-25T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00772",
+    "employeeId": "emp-026",
+    "date": "2026-06-26",
+    "status": "present",
+    "checkIn": "2026-06-26T08:55:00",
+    "checkOut": "2026-06-26T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00773",
+    "employeeId": "emp-026",
+    "date": "2026-06-27",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00774",
+    "employeeId": "emp-026",
+    "date": "2026-06-28",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00775",
+    "employeeId": "emp-026",
+    "date": "2026-06-29",
+    "status": "half-day",
+    "checkIn": "2026-06-29T09:00:00",
+    "checkOut": "2026-06-29T13:00:00",
+    "hoursWorked": 4
+  },
+  {
+    "id": "att-00776",
+    "employeeId": "emp-026",
+    "date": "2026-06-30",
+    "status": "present",
+    "checkIn": "2026-06-30T08:55:00",
+    "checkOut": "2026-06-30T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00777",
+    "employeeId": "emp-026",
+    "date": "2026-07-01",
+    "status": "present",
+    "checkIn": "2026-07-01T08:55:00",
+    "checkOut": "2026-07-01T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00778",
+    "employeeId": "emp-026",
+    "date": "2026-07-02",
+    "status": "late",
+    "checkIn": "2026-07-02T09:36:00",
+    "checkOut": "2026-07-02T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00779",
+    "employeeId": "emp-026",
+    "date": "2026-07-03",
+    "status": "present",
+    "checkIn": "2026-07-03T08:55:00",
+    "checkOut": "2026-07-03T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00780",
+    "employeeId": "emp-026",
+    "date": "2026-07-04",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00781",
+    "employeeId": "emp-027",
+    "date": "2026-06-05",
+    "status": "present",
+    "checkIn": "2026-06-05T08:55:00",
+    "checkOut": "2026-06-05T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00782",
+    "employeeId": "emp-027",
+    "date": "2026-06-06",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00783",
+    "employeeId": "emp-027",
+    "date": "2026-06-07",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00784",
+    "employeeId": "emp-027",
+    "date": "2026-06-08",
+    "status": "present",
+    "checkIn": "2026-06-08T08:55:00",
+    "checkOut": "2026-06-08T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00785",
+    "employeeId": "emp-027",
+    "date": "2026-06-09",
+    "status": "half-day",
+    "checkIn": "2026-06-09T09:00:00",
+    "checkOut": "2026-06-09T13:00:00",
+    "hoursWorked": 4
+  },
+  {
+    "id": "att-00786",
+    "employeeId": "emp-027",
+    "date": "2026-06-10",
+    "status": "present",
+    "checkIn": "2026-06-10T08:55:00",
+    "checkOut": "2026-06-10T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00787",
+    "employeeId": "emp-027",
+    "date": "2026-06-11",
+    "status": "present",
+    "checkIn": "2026-06-11T08:55:00",
+    "checkOut": "2026-06-11T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00788",
+    "employeeId": "emp-027",
+    "date": "2026-06-12",
+    "status": "late",
+    "checkIn": "2026-06-12T09:36:00",
+    "checkOut": "2026-06-12T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00789",
+    "employeeId": "emp-027",
+    "date": "2026-06-13",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00790",
+    "employeeId": "emp-027",
+    "date": "2026-06-14",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00791",
+    "employeeId": "emp-027",
+    "date": "2026-06-15",
+    "status": "late",
+    "checkIn": "2026-06-15T09:33:00",
+    "checkOut": "2026-06-15T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00792",
+    "employeeId": "emp-027",
+    "date": "2026-06-16",
+    "status": "holiday",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00793",
+    "employeeId": "emp-027",
+    "date": "2026-06-17",
+    "status": "present",
+    "checkIn": "2026-06-17T08:55:00",
+    "checkOut": "2026-06-17T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00794",
+    "employeeId": "emp-027",
+    "date": "2026-06-18",
+    "status": "absent",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00795",
+    "employeeId": "emp-027",
+    "date": "2026-06-19",
+    "status": "present",
+    "checkIn": "2026-06-19T08:55:00",
+    "checkOut": "2026-06-19T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00796",
+    "employeeId": "emp-027",
+    "date": "2026-06-20",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00797",
+    "employeeId": "emp-027",
+    "date": "2026-06-21",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00798",
+    "employeeId": "emp-027",
+    "date": "2026-06-22",
+    "status": "present",
+    "checkIn": "2026-06-22T08:55:00",
+    "checkOut": "2026-06-22T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00799",
+    "employeeId": "emp-027",
+    "date": "2026-06-23",
+    "status": "present",
+    "checkIn": "2026-06-23T08:55:00",
+    "checkOut": "2026-06-23T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00800",
+    "employeeId": "emp-027",
+    "date": "2026-06-24",
+    "status": "present",
+    "checkIn": "2026-06-24T08:55:00",
+    "checkOut": "2026-06-24T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00801",
+    "employeeId": "emp-027",
+    "date": "2026-06-25",
+    "status": "present",
+    "checkIn": "2026-06-25T08:55:00",
+    "checkOut": "2026-06-25T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00802",
+    "employeeId": "emp-027",
+    "date": "2026-06-26",
+    "status": "present",
+    "checkIn": "2026-06-26T08:55:00",
+    "checkOut": "2026-06-26T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00803",
+    "employeeId": "emp-027",
+    "date": "2026-06-27",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00804",
+    "employeeId": "emp-027",
+    "date": "2026-06-28",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00805",
+    "employeeId": "emp-027",
+    "date": "2026-06-29",
+    "status": "half-day",
+    "checkIn": "2026-06-29T09:00:00",
+    "checkOut": "2026-06-29T13:00:00",
+    "hoursWorked": 4
+  },
+  {
+    "id": "att-00806",
+    "employeeId": "emp-027",
+    "date": "2026-06-30",
+    "status": "present",
+    "checkIn": "2026-06-30T08:55:00",
+    "checkOut": "2026-06-30T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00807",
+    "employeeId": "emp-027",
+    "date": "2026-07-01",
+    "status": "present",
+    "checkIn": "2026-07-01T08:55:00",
+    "checkOut": "2026-07-01T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00808",
+    "employeeId": "emp-027",
+    "date": "2026-07-02",
+    "status": "late",
+    "checkIn": "2026-07-02T09:36:00",
+    "checkOut": "2026-07-02T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00809",
+    "employeeId": "emp-027",
+    "date": "2026-07-03",
+    "status": "present",
+    "checkIn": "2026-07-03T08:55:00",
+    "checkOut": "2026-07-03T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00810",
+    "employeeId": "emp-027",
+    "date": "2026-07-04",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00811",
+    "employeeId": "emp-028",
+    "date": "2026-06-05",
+    "status": "present",
+    "checkIn": "2026-06-05T08:55:00",
+    "checkOut": "2026-06-05T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00812",
+    "employeeId": "emp-028",
+    "date": "2026-06-06",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00813",
+    "employeeId": "emp-028",
+    "date": "2026-06-07",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00814",
+    "employeeId": "emp-028",
+    "date": "2026-06-08",
+    "status": "present",
+    "checkIn": "2026-06-08T08:55:00",
+    "checkOut": "2026-06-08T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00815",
+    "employeeId": "emp-028",
+    "date": "2026-06-09",
+    "status": "half-day",
+    "checkIn": "2026-06-09T09:00:00",
+    "checkOut": "2026-06-09T13:00:00",
+    "hoursWorked": 4
+  },
+  {
+    "id": "att-00816",
+    "employeeId": "emp-028",
+    "date": "2026-06-10",
+    "status": "present",
+    "checkIn": "2026-06-10T08:55:00",
+    "checkOut": "2026-06-10T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00817",
+    "employeeId": "emp-028",
+    "date": "2026-06-11",
+    "status": "present",
+    "checkIn": "2026-06-11T08:55:00",
+    "checkOut": "2026-06-11T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00818",
+    "employeeId": "emp-028",
+    "date": "2026-06-12",
+    "status": "late",
+    "checkIn": "2026-06-12T09:36:00",
+    "checkOut": "2026-06-12T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00819",
+    "employeeId": "emp-028",
+    "date": "2026-06-13",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00820",
+    "employeeId": "emp-028",
+    "date": "2026-06-14",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00821",
+    "employeeId": "emp-028",
+    "date": "2026-06-15",
+    "status": "late",
+    "checkIn": "2026-06-15T09:33:00",
+    "checkOut": "2026-06-15T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00822",
+    "employeeId": "emp-028",
+    "date": "2026-06-16",
+    "status": "holiday",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00823",
+    "employeeId": "emp-028",
+    "date": "2026-06-17",
+    "status": "present",
+    "checkIn": "2026-06-17T08:55:00",
+    "checkOut": "2026-06-17T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00824",
+    "employeeId": "emp-028",
+    "date": "2026-06-18",
+    "status": "absent",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00825",
+    "employeeId": "emp-028",
+    "date": "2026-06-19",
+    "status": "present",
+    "checkIn": "2026-06-19T08:55:00",
+    "checkOut": "2026-06-19T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00826",
+    "employeeId": "emp-028",
+    "date": "2026-06-20",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00827",
+    "employeeId": "emp-028",
+    "date": "2026-06-21",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00828",
+    "employeeId": "emp-028",
+    "date": "2026-06-22",
+    "status": "present",
+    "checkIn": "2026-06-22T08:55:00",
+    "checkOut": "2026-06-22T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00829",
+    "employeeId": "emp-028",
+    "date": "2026-06-23",
+    "status": "present",
+    "checkIn": "2026-06-23T08:55:00",
+    "checkOut": "2026-06-23T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00830",
+    "employeeId": "emp-028",
+    "date": "2026-06-24",
+    "status": "present",
+    "checkIn": "2026-06-24T08:55:00",
+    "checkOut": "2026-06-24T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00831",
+    "employeeId": "emp-028",
+    "date": "2026-06-25",
+    "status": "present",
+    "checkIn": "2026-06-25T08:55:00",
+    "checkOut": "2026-06-25T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00832",
+    "employeeId": "emp-028",
+    "date": "2026-06-26",
+    "status": "present",
+    "checkIn": "2026-06-26T08:55:00",
+    "checkOut": "2026-06-26T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00833",
+    "employeeId": "emp-028",
+    "date": "2026-06-27",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00834",
+    "employeeId": "emp-028",
+    "date": "2026-06-28",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00835",
+    "employeeId": "emp-028",
+    "date": "2026-06-29",
+    "status": "half-day",
+    "checkIn": "2026-06-29T09:00:00",
+    "checkOut": "2026-06-29T13:00:00",
+    "hoursWorked": 4
+  },
+  {
+    "id": "att-00836",
+    "employeeId": "emp-028",
+    "date": "2026-06-30",
+    "status": "present",
+    "checkIn": "2026-06-30T08:55:00",
+    "checkOut": "2026-06-30T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00837",
+    "employeeId": "emp-028",
+    "date": "2026-07-01",
+    "status": "present",
+    "checkIn": "2026-07-01T08:55:00",
+    "checkOut": "2026-07-01T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00838",
+    "employeeId": "emp-028",
+    "date": "2026-07-02",
+    "status": "late",
+    "checkIn": "2026-07-02T09:36:00",
+    "checkOut": "2026-07-02T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00839",
+    "employeeId": "emp-028",
+    "date": "2026-07-03",
+    "status": "present",
+    "checkIn": "2026-07-03T08:55:00",
+    "checkOut": "2026-07-03T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00840",
+    "employeeId": "emp-028",
+    "date": "2026-07-04",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00841",
+    "employeeId": "emp-029",
+    "date": "2026-06-05",
+    "status": "present",
+    "checkIn": "2026-06-05T08:55:00",
+    "checkOut": "2026-06-05T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00842",
+    "employeeId": "emp-029",
+    "date": "2026-06-06",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00843",
+    "employeeId": "emp-029",
+    "date": "2026-06-07",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00844",
+    "employeeId": "emp-029",
+    "date": "2026-06-08",
+    "status": "present",
+    "checkIn": "2026-06-08T08:55:00",
+    "checkOut": "2026-06-08T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00845",
+    "employeeId": "emp-029",
+    "date": "2026-06-09",
+    "status": "half-day",
+    "checkIn": "2026-06-09T09:00:00",
+    "checkOut": "2026-06-09T13:00:00",
+    "hoursWorked": 4
+  },
+  {
+    "id": "att-00846",
+    "employeeId": "emp-029",
+    "date": "2026-06-10",
+    "status": "present",
+    "checkIn": "2026-06-10T08:55:00",
+    "checkOut": "2026-06-10T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00847",
+    "employeeId": "emp-029",
+    "date": "2026-06-11",
+    "status": "present",
+    "checkIn": "2026-06-11T08:55:00",
+    "checkOut": "2026-06-11T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00848",
+    "employeeId": "emp-029",
+    "date": "2026-06-12",
+    "status": "late",
+    "checkIn": "2026-06-12T09:36:00",
+    "checkOut": "2026-06-12T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00849",
+    "employeeId": "emp-029",
+    "date": "2026-06-13",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00850",
+    "employeeId": "emp-029",
+    "date": "2026-06-14",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00851",
+    "employeeId": "emp-029",
+    "date": "2026-06-15",
+    "status": "late",
+    "checkIn": "2026-06-15T09:33:00",
+    "checkOut": "2026-06-15T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00852",
+    "employeeId": "emp-029",
+    "date": "2026-06-16",
+    "status": "holiday",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00853",
+    "employeeId": "emp-029",
+    "date": "2026-06-17",
+    "status": "present",
+    "checkIn": "2026-06-17T08:55:00",
+    "checkOut": "2026-06-17T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00854",
+    "employeeId": "emp-029",
+    "date": "2026-06-18",
+    "status": "absent",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00855",
+    "employeeId": "emp-029",
+    "date": "2026-06-19",
+    "status": "present",
+    "checkIn": "2026-06-19T08:55:00",
+    "checkOut": "2026-06-19T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00856",
+    "employeeId": "emp-029",
+    "date": "2026-06-20",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00857",
+    "employeeId": "emp-029",
+    "date": "2026-06-21",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00858",
+    "employeeId": "emp-029",
+    "date": "2026-06-22",
+    "status": "present",
+    "checkIn": "2026-06-22T08:55:00",
+    "checkOut": "2026-06-22T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00859",
+    "employeeId": "emp-029",
+    "date": "2026-06-23",
+    "status": "present",
+    "checkIn": "2026-06-23T08:55:00",
+    "checkOut": "2026-06-23T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00860",
+    "employeeId": "emp-029",
+    "date": "2026-06-24",
+    "status": "present",
+    "checkIn": "2026-06-24T08:55:00",
+    "checkOut": "2026-06-24T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00861",
+    "employeeId": "emp-029",
+    "date": "2026-06-25",
+    "status": "present",
+    "checkIn": "2026-06-25T08:55:00",
+    "checkOut": "2026-06-25T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00862",
+    "employeeId": "emp-029",
+    "date": "2026-06-26",
+    "status": "present",
+    "checkIn": "2026-06-26T08:55:00",
+    "checkOut": "2026-06-26T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00863",
+    "employeeId": "emp-029",
+    "date": "2026-06-27",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00864",
+    "employeeId": "emp-029",
+    "date": "2026-06-28",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  },
+  {
+    "id": "att-00865",
+    "employeeId": "emp-029",
+    "date": "2026-06-29",
+    "status": "half-day",
+    "checkIn": "2026-06-29T09:00:00",
+    "checkOut": "2026-06-29T13:00:00",
+    "hoursWorked": 4
+  },
+  {
+    "id": "att-00866",
+    "employeeId": "emp-029",
+    "date": "2026-06-30",
+    "status": "present",
+    "checkIn": "2026-06-30T08:55:00",
+    "checkOut": "2026-06-30T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00867",
+    "employeeId": "emp-029",
+    "date": "2026-07-01",
+    "status": "present",
+    "checkIn": "2026-07-01T08:55:00",
+    "checkOut": "2026-07-01T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00868",
+    "employeeId": "emp-029",
+    "date": "2026-07-02",
+    "status": "late",
+    "checkIn": "2026-07-02T09:36:00",
+    "checkOut": "2026-07-02T18:00:00",
+    "hoursWorked": 7.5
+  },
+  {
+    "id": "att-00869",
+    "employeeId": "emp-029",
+    "date": "2026-07-03",
+    "status": "present",
+    "checkIn": "2026-07-03T08:55:00",
+    "checkOut": "2026-07-03T17:50:00",
+    "hoursWorked": 8.9
+  },
+  {
+    "id": "att-00870",
+    "employeeId": "emp-029",
+    "date": "2026-07-04",
+    "status": "weekend",
+    "checkIn": null,
+    "checkOut": null,
+    "hoursWorked": 0
+  }
+]

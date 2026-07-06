@@ -1,0 +1,114 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+  Design tokens
+  -------------
+  All colors are expressed as raw HSL triples (no hsl() wrapper) so Tailwind
+  can inject alpha values via `hsl(var(--x) / <alpha-value>)`. Light values
+  live on :root, dark overrides live on .dark. The Sidebar/Navbar/Theme
+  system reads only these variables, never raw hex, so a rebrand is a
+  one-file change.
+*/
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 240 10% 4%;
+
+    --surface: 0 0% 100%;
+    --surface-muted: 240 5% 96%;
+
+    --border: 240 6% 90%;
+    --ring: 235 85% 62%;
+
+    --primary: 240 6% 10%;
+    --primary-foreground: 0 0% 100%;
+
+    --muted: 240 5% 96%;
+    --muted-foreground: 240 4% 46%;
+
+    --accent: 235 85% 62%;
+    --accent-foreground: 0 0% 100%;
+
+    --success: 152 60% 40%;
+    --warning: 38 92% 50%;
+    --danger: 0 72% 51%;
+  }
+
+  .dark {
+    --background: 240 6% 6%;
+    --foreground: 0 0% 96%;
+
+    --surface: 240 6% 9%;
+    --surface-muted: 240 5% 14%;
+
+    --border: 240 5% 18%;
+    --ring: 235 85% 66%;
+
+    --primary: 0 0% 96%;
+    --primary-foreground: 240 6% 10%;
+
+    --muted: 240 5% 14%;
+    --muted-foreground: 240 5% 62%;
+
+    --accent: 235 85% 66%;
+    --accent-foreground: 0 0% 100%;
+
+    --success: 152 55% 45%;
+    --warning: 38 92% 55%;
+    --danger: 0 70% 58%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    color-scheme: light;
+  }
+
+  html.dark {
+    color-scheme: dark;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings:
+      'cv02',
+      'cv03',
+      'cv04',
+      'cv11';
+  }
+
+  /* Visible keyboard focus everywhere, no exceptions */
+  :focus-visible {
+    @apply outline-none ring-2 ring-ring ring-offset-2 ring-offset-background;
+  }
+}
+
+@layer utilities {
+  .scrollbar-thin {
+    scrollbar-width: thin;
+    scrollbar-color: hsl(var(--border)) transparent;
+  }
+  .scrollbar-thin::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  .scrollbar-thin::-webkit-scrollbar-thumb {
+    background-color: hsl(var(--border));
+    border-radius: 9999px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

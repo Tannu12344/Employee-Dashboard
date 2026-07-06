@@ -1,0 +1,68 @@
+[
+  {
+    "id": "hol-01",
+    "name": "New Year's Day",
+    "date": "2026-01-01",
+    "type": "public"
+  },
+  {
+    "id": "hol-02",
+    "name": "Martin Luther King Jr. Day",
+    "date": "2026-01-19",
+    "type": "public"
+  },
+  {
+    "id": "hol-03",
+    "name": "Presidents' Day",
+    "date": "2026-02-16",
+    "type": "public"
+  },
+  {
+    "id": "hol-04",
+    "name": "Memorial Day",
+    "date": "2026-05-25",
+    "type": "public"
+  },
+  {
+    "id": "hol-05",
+    "name": "Company Wellness Day",
+    "date": "2026-06-16",
+    "type": "company"
+  },
+  {
+    "id": "hol-06",
+    "name": "Independence Day",
+    "date": "2026-07-03",
+    "type": "public"
+  },
+  {
+    "id": "hol-07",
+    "name": "Labor Day",
+    "date": "2026-09-07",
+    "type": "public"
+  },
+  {
+    "id": "hol-08",
+    "name": "Thanksgiving Day",
+    "date": "2026-11-26",
+    "type": "public"
+  },
+  {
+    "id": "hol-09",
+    "name": "Day After Thanksgiving",
+    "date": "2026-11-27",
+    "type": "company"
+  },
+  {
+    "id": "hol-10",
+    "name": "Christmas Day",
+    "date": "2026-12-25",
+    "type": "public"
+  },
+  {
+    "id": "hol-11",
+    "name": "New Year's Eve (half day)",
+    "date": "2026-12-31",
+    "type": "company"
+  }
+]

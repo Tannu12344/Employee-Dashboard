@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="theme-color" content="#0A0A0A" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Employee Dashboard</title>
+    <!--
+      Prevents a flash of the wrong theme on first paint by applying the
+      persisted theme class before React hydrates. Kept intentionally tiny
+      and dependency-free.
+    -->
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('theme-storage');
+          var theme = stored ? JSON.parse(stored).state.theme : 'system';
+          var systemDark = window.matchMedia(
+            '(prefers-color-scheme: dark)'
+          ).matches;
+          var isDark = theme === 'dark' || (theme === 'system' && systemDark);
+          document.documentElement.classList.toggle('dark', isDark);
+        } catch (e) {
+          /* no-op: fall back to light theme */
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

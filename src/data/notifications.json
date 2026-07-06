@@ -1,0 +1,209 @@
+[
+  {
+    "id": "ntf-0001",
+    "type": "leave-approved",
+    "title": "Leave request approved",
+    "message": "Your annual leave request for Jul 10–12 has been approved.",
+    "createdAt": "2026-07-04T00:00:00",
+    "read": false,
+    "link": "/leave"
+  },
+  {
+    "id": "ntf-0002",
+    "type": "leave-rejected",
+    "title": "Leave request rejected",
+    "message": "Your unpaid leave request could not be approved. See comments.",
+    "createdAt": "2026-07-04T00:00:00",
+    "read": false,
+    "link": "/leave"
+  },
+  {
+    "id": "ntf-0003",
+    "type": "announcement",
+    "title": "New announcement published",
+    "message": "Q3 All-Hands scheduled for July 15 — check the announcements board.",
+    "createdAt": "2026-07-03T00:00:00",
+    "read": false,
+    "link": "/announcements"
+  },
+  {
+    "id": "ntf-0004",
+    "type": "attendance",
+    "title": "Missed check-out",
+    "message": "You forgot to check out yesterday. Please update your attendance log.",
+    "createdAt": "2026-07-03T00:00:00",
+    "read": false
+  },
+  {
+    "id": "ntf-0005",
+    "type": "system",
+    "title": "Profile update required",
+    "message": "Please confirm your emergency contact details in your profile.",
+    "createdAt": "2026-07-02T00:00:00",
+    "read": false
+  },
+  {
+    "id": "ntf-0006",
+    "type": "leave-approved",
+    "title": "Leave request approved",
+    "message": "Your annual leave request for Jul 10–12 has been approved.",
+    "createdAt": "2026-07-02T00:00:00",
+    "read": false,
+    "link": "/leave"
+  },
+  {
+    "id": "ntf-0007",
+    "type": "leave-rejected",
+    "title": "Leave request rejected",
+    "message": "Your unpaid leave request could not be approved. See comments.",
+    "createdAt": "2026-07-01T00:00:00",
+    "read": false,
+    "link": "/leave"
+  },
+  {
+    "id": "ntf-0008",
+    "type": "announcement",
+    "title": "New announcement published",
+    "message": "Q3 All-Hands scheduled for July 15 — check the announcements board.",
+    "createdAt": "2026-07-01T00:00:00",
+    "read": true,
+    "link": "/announcements"
+  },
+  {
+    "id": "ntf-0009",
+    "type": "attendance",
+    "title": "Missed check-out",
+    "message": "You forgot to check out yesterday. Please update your attendance log.",
+    "createdAt": "2026-06-30T00:00:00",
+    "read": true
+  },
+  {
+    "id": "ntf-0010",
+    "type": "system",
+    "title": "Profile update required",
+    "message": "Please confirm your emergency contact details in your profile.",
+    "createdAt": "2026-06-30T00:00:00",
+    "read": true
+  },
+  {
+    "id": "ntf-0011",
+    "type": "leave-approved",
+    "title": "Leave request approved",
+    "message": "Your annual leave request for Jul 10–12 has been approved.",
+    "createdAt": "2026-06-29T00:00:00",
+    "read": true,
+    "link": "/leave"
+  },
+  {
+    "id": "ntf-0012",
+    "type": "leave-rejected",
+    "title": "Leave request rejected",
+    "message": "Your unpaid leave request could not be approved. See comments.",
+    "createdAt": "2026-06-29T00:00:00",
+    "read": true,
+    "link": "/leave"
+  },
+  {
+    "id": "ntf-0013",
+    "type": "announcement",
+    "title": "New announcement published",
+    "message": "Q3 All-Hands scheduled for July 15 — check the announcements board.",
+    "createdAt": "2026-06-28T00:00:00",
+    "read": true,
+    "link": "/announcements"
+  },
+  {
+    "id": "ntf-0014",
+    "type": "attendance",
+    "title": "Missed check-out",
+    "message": "You forgot to check out yesterday. Please update your attendance log.",
+    "createdAt": "2026-06-28T00:00:00",
+    "read": true
+  },
+  {
+    "id": "ntf-0015",
+    "type": "system",
+    "title": "Profile update required",
+    "message": "Please confirm your emergency contact details in your profile.",
+    "createdAt": "2026-06-27T00:00:00",
+    "read": true
+  },
+  {
+    "id": "ntf-0016",
+    "type": "leave-approved",
+    "title": "Leave request approved",
+    "message": "Your annual leave request for Jul 10–12 has been approved.",
+    "createdAt": "2026-06-27T00:00:00",
+    "read": true,
+    "link": "/leave"
+  },
+  {
+    "id": "ntf-0017",
+    "type": "leave-rejected",
+    "title": "Leave request rejected",
+    "message": "Your unpaid leave request could not be approved. See comments.",
+    "createdAt": "2026-06-26T00:00:00",
+    "read": true,
+    "link": "/leave"
+  },
+  {
+    "id": "ntf-0018",
+    "type": "announcement",
+    "title": "New announcement published",
+    "message": "Q3 All-Hands scheduled for July 15 — check the announcements board.",
+    "createdAt": "2026-06-26T00:00:00",
+    "read": true,
+    "link": "/announcements"
+  },
+  {
+    "id": "ntf-0019",
+    "type": "attendance",
+    "title": "Missed check-out",
+    "message": "You forgot to check out yesterday. Please update your attendance log.",
+    "createdAt": "2026-06-25T00:00:00",
+    "read": true
+  },
+  {
+    "id": "ntf-0020",
+    "type": "system",
+    "title": "Profile update required",
+    "message": "Please confirm your emergency contact details in your profile.",
+    "createdAt": "2026-06-25T00:00:00",
+    "read": true
+  },
+  {
+    "id": "ntf-0021",
+    "type": "leave-approved",
+    "title": "Leave request approved",
+    "message": "Your annual leave request for Jul 10–12 has been approved.",
+    "createdAt": "2026-06-24T00:00:00",
+    "read": true,
+    "link": "/leave"
+  },
+  {
+    "id": "ntf-0022",
+    "type": "leave-rejected",
+    "title": "Leave request rejected",
+    "message": "Your unpaid leave request could not be approved. See comments.",
+    "createdAt": "2026-06-24T00:00:00",
+    "read": true,
+    "link": "/leave"
+  },
+  {
+    "id": "ntf-0023",
+    "type": "announcement",
+    "title": "New announcement published",
+    "message": "Q3 All-Hands scheduled for July 15 — check the announcements board.",
+    "createdAt": "2026-06-23T00:00:00",
+    "read": true,
+    "link": "/announcements"
+  },
+  {
+    "id": "ntf-0024",
+    "type": "attendance",
+    "title": "Missed check-out",
+    "message": "You forgot to check out yesterday. Please update your attendance log.",
+    "createdAt": "2026-06-23T00:00:00",
+    "read": true
+  }
+]
